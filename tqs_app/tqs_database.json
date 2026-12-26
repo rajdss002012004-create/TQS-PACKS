@@ -21,6 +21,15 @@
       "iconKey": "science",
       "colorIndex": 0,
       "order": 0
+    },
+    {
+      "id": "s_1798310302262239",
+      "bannerId": "b_cbse_bseb",
+      "name": "SOCIAL SCIENCE",
+      "shortDesc": "",
+      "iconKey": "science",
+      "colorIndex": 0,
+      "order": 1
     }
   ],
   "chapters": [],
