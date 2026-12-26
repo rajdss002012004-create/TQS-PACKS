@@ -12,7 +12,17 @@
       "order": 1
     }
   ],
-  "subjects": [],
+  "subjects": [
+    {
+      "id": "s_1798310129690904",
+      "bannerId": "b_cbse_bseb",
+      "name": "GENERAL SCIENCE",
+      "shortDesc": "",
+      "iconKey": "science",
+      "colorIndex": 0,
+      "order": 0
+    }
+  ],
   "chapters": [],
   "questions": []
 }
