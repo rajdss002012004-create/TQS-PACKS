@@ -1,11 +1,11 @@
 {
-  "version": 1798309149,
-  "updatedAt": "2026-12-26T18:19:09.432417Z",
+  "version": 1798309186,
+  "updatedAt": "2026-12-26T18:19:46.462624Z",
   "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@main/tqs_app/tqs_database.json",
   "counts": {
-    "banners": 3,
-    "subjects": 5,
-    "chapters": 8,
-    "questions": 4
+    "banners": 1,
+    "subjects": 0,
+    "chapters": 0,
+    "questions": 0
   }
 }
