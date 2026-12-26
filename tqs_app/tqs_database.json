@@ -39,6 +39,24 @@
       "iconKey": "science",
       "colorIndex": 0,
       "order": 2
+    },
+    {
+      "id": "s_1798310459334972",
+      "bannerId": "b_cbse_bseb",
+      "name": "INM",
+      "shortDesc": "BIHAR+INDIA",
+      "iconKey": "science",
+      "colorIndex": 0,
+      "order": 3
+    },
+    {
+      "id": "s_1798310496850568",
+      "bannerId": "b_cbse_bseb",
+      "name": "SOCIAL SCIENCE",
+      "shortDesc": "BIHAR SPECIAL+POLITY",
+      "iconKey": "science",
+      "colorIndex": 0,
+      "order": 4
     }
   ],
   "chapters": [],
