@@ -1,245 +1,280 @@
 {
+  "version": 3,
   "banners": [
     {
-      "order": 0,
-      "themeIndex": 0,
       "id": "b_board",
-      "subtitle": "Class 6 to 12 • Chapter-wise Objective MCQ Practice",
-      "isLive": true,
       "title": "BOARD EXAM 2026-27",
-      "badge": "FEATURED"
+      "subtitle": "Class 6 to 12 • Chapter-wise Objective MCQ Practice",
+      "badge": "FEATURED",
+      "imageUrl": null,
+      "themeIndex": 0,
+      "isLive": true,
+      "order": 0
     },
     {
-      "badge": "HOT TEST",
-      "themeIndex": 1,
+      "id": "b_cbse_bseb",
       "title": "NCERT & STATE BOARD SPECIAL",
       "subtitle": "High-scoring MCQs with Detailed Explanations",
-      "id": "b_cbse_bseb",
-      "order": 1,
-      "isLive": true
+      "badge": "HOT TEST",
+      "imageUrl": null,
+      "themeIndex": 1,
+      "isLive": true,
+      "order": 1
     },
     {
-      "subtitle": "Concept Building Mock Sets for Top Rankers",
-      "themeIndex": 2,
       "id": "b_olympiad",
       "title": "FOUNDATION & OLYMPIAD",
+      "subtitle": "Concept Building Mock Sets for Top Rankers",
       "badge": "NEW SET",
-      "order": 2,
-      "isLive": true
+      "imageUrl": null,
+      "themeIndex": 2,
+      "isLive": true,
+      "order": 2
     }
   ],
   "subjects": [
     {
+      "id": "s_sci",
       "bannerId": "b_board",
       "name": "Science",
-      "id": "s_sci",
-      "order": 0,
       "shortDesc": "Physics, Chemistry & Biology",
       "iconKey": "science",
-      "colorIndex": 1
+      "colorIndex": 1,
+      "order": 0
     },
     {
       "id": "s_math",
-      "iconKey": "math",
+      "bannerId": "b_board",
+      "name": "Mathematics",
       "shortDesc": "Algebra, Geometry & Number System",
-      "order": 1,
+      "iconKey": "math",
       "colorIndex": 0,
-      "bannerId": "b_board",
-      "name": "Mathematics"
+      "order": 1
     },
     {
-      "order": 2,
-      "name": "Social Science",
-      "bannerId": "b_board",
-      "shortDesc": "History, Civics & Geography",
       "id": "s_sst",
-      "iconKey": "social",
-      "colorIndex": 2
-    },
-    {
-      "name": "English",
-      "order": 3,
-      "shortDesc": "Grammar, Comprehension & Prose",
-      "id": "s_eng",
-      "colorIndex": 3,
-      "iconKey": "english",
-      "bannerId": "b_board"
-    },
-    {
       "bannerId": "b_board",
-      "iconKey": "hindi",
-      "shortDesc": "Vyakaran & Sahitya MCQs",
+      "name": "Social Science",
+      "shortDesc": "History, Civics & Geography",
+      "iconKey": "social",
+      "colorIndex": 2,
+      "order": 2
+    },
+    {
+      "id": "s_eng",
+      "bannerId": "b_board",
+      "name": "English",
+      "shortDesc": "Grammar, Comprehension & Prose",
+      "iconKey": "english",
+      "colorIndex": 3,
+      "order": 3
+    },
+    {
       "id": "s_hin",
+      "bannerId": "b_board",
       "name": "Hindi",
+      "shortDesc": "Vyakaran & Sahitya MCQs",
+      "iconKey": "hindi",
       "colorIndex": 4,
       "order": 4
     }
   ],
   "chapters": [
     {
-      "subjectId": "s_math",
-      "name": "Real Numbers",
       "id": "c_math10_1",
+      "subjectId": "s_math",
+      "classLevel": 10,
+      "name": "Real Numbers",
       "description": "HCF, LCM & irrational numbers",
       "order": 0,
-      "classLevel": 10
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
     },
     {
-      "order": 0,
-      "classLevel": 10,
-      "proofPdfName": "Sample_NCERT_Class10_Sci_Ch1.pdf",
       "id": "c_sci10_1",
+      "subjectId": "s_sci",
+      "classLevel": 10,
+      "name": "Chemical Reactions and Equations",
+      "description": "Balancing equations, oxidation, reduction & types",
+      "order": 0,
+      "proofPdfName": "Sample_NCERT_Class10_Sci_Ch1.pdf",
       "proofPages": [
         "Chapter 1: Chemical Reactions and Equations\nWhen zinc granules react with dilute hydrochloric acid (HCl), zinc chloride and hydrogen gas are released.\nCalcium oxide (CaO) is commonly called quicklime.\nA solution of slaked lime, calcium hydroxide Ca(OH)2, is used for whitewashing walls.",
         "Types of Chemical Reactions\nReactions in which energy is absorbed from the surroundings are known as endothermic reactions.\nRusting of iron is a classic example of oxidation reaction forming hydrated iron(III) oxide."
       ],
-      "description": "Balancing equations, oxidation, reduction & types",
-      "name": "Chemical Reactions and Equations",
+      "scertPdfName": "Sample_SCERT_Class10_Sci_Ch1.pdf",
       "scertPages": [
         "SCERT Bihar Board Notes - Rasayanik Abhikriya\nJab jasta (zinc) ke dane tanu HCl amla se abhikriya karte hain to hydrogen gas nikalta hai.\nBina bujhe chune (quicklime) ka rasayanik sutra CaO hota hai.\nLohe me jang lagna oxidation abhikriya ka udaharan hai."
-      ],
-      "scertPdfName": "Sample_SCERT_Class10_Sci_Ch1.pdf",
-      "subjectId": "s_sci"
+      ]
     },
     {
-      "name": "Units and Measurements",
       "id": "c_sci11_1",
-      "description": "SI units & dimensions",
       "subjectId": "s_sci",
+      "classLevel": 11,
+      "name": "Units and Measurements",
+      "description": "SI units & dimensions",
       "order": 0,
-      "classLevel": 11
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
     },
     {
-      "classLevel": 12,
-      "order": 0,
-      "name": "Electric Charges and Fields",
+      "id": "c_sci12_1",
       "subjectId": "s_sci",
+      "classLevel": 12,
+      "name": "Electric Charges and Fields",
       "description": "Coulomb law & Gauss theorem",
-      "id": "c_sci12_1"
+      "order": 0,
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
     },
     {
       "id": "c_sci6_1",
-      "order": 0,
-      "description": "Sources of food & herbivores",
       "subjectId": "s_sci",
+      "classLevel": 6,
       "name": "Food: Where Does It Come From?",
-      "classLevel": 6
+      "description": "Sources of food & herbivores",
+      "order": 0,
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
     },
     {
-      "description": "Photosynthesis & autotrophs",
+      "id": "c_sci7_1",
       "subjectId": "s_sci",
       "classLevel": 7,
       "name": "Nutrition in Plants",
-      "id": "c_sci7_1",
-      "order": 0
-    },
-    {
-      "classLevel": 8,
-      "subjectId": "s_sci",
-      "id": "c_sci8_1",
+      "description": "Photosynthesis & autotrophs",
       "order": 0,
-      "name": "Force and Pressure",
-      "description": "Forces, friction & pressure"
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
     },
     {
-      "classLevel": 9,
+      "id": "c_sci8_1",
+      "subjectId": "s_sci",
+      "classLevel": 8,
+      "name": "Force and Pressure",
+      "description": "Forces, friction & pressure",
+      "order": 0,
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
+    },
+    {
       "id": "c_sci9_1",
       "subjectId": "s_sci",
+      "classLevel": 9,
       "name": "Matter in Our Surroundings",
       "description": "States of matter & evaporation",
-      "order": 0
+      "order": 0,
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
     }
   ],
   "questions": [
     {
-      "proofLine": 2,
-      "explanation": "Zn + 2HCl → ZnCl₂ + H₂↑. Hydrogen gas burns with a pop sound.",
       "id": "q1",
-      "scertExcerpt": "Jab jasta (zinc) ke dane tanu HCl amla se abhikriya karte hain to hydrogen gas nikalta hai.",
-      "scertLine": 2,
+      "chapterId": "c_sci10_1",
+      "question": "Which gas is released when zinc granules react with dilute hydrochloric acid?",
+      "questionHi": "जब जिंक के दाने तनु हाइड्रोक्लोरिक अम्ल के साथ अभिक्रिया करते हैं, तो कौन-सी गैस निकलती है?",
       "options": [
         "Oxygen",
         "Hydrogen",
         "Carbon dioxide",
         "Nitrogen"
       ],
-      "scertPage": 1,
-      "proofExcerpt": "When zinc granules react with dilute hydrochloric acid (HCl), zinc chloride and hydrogen gas are released.",
-      "question": "Which gas is released when zinc granules react with dilute hydrochloric acid?",
-      "proofPage": 1,
-      "chapterId": "c_sci10_1",
-      "correctIndex": 1,
-      "explanationHi": "Zn + 2HCl → ZnCl₂ + H₂↑। हाइड्रोजन गैस पॉप ध्वनि के साथ जलती है।",
-      "questionHi": "जब जिंक के दाने तनु हाइड्रोक्लोरिक अम्ल के साथ अभिक्रिया करते हैं, तो कौन-सी गैस निकलती है?",
       "optionsHi": [
         "ऑक्सीजन",
         "हाइड्रोजन",
         "कार्बन डाइऑक्साइड",
         "नाइट्रोजन"
-      ]
+      ],
+      "correctIndex": 1,
+      "explanation": "Zn + 2HCl → ZnCl₂ + H₂↑. Hydrogen gas burns with a pop sound.",
+      "explanationHi": "Zn + 2HCl → ZnCl₂ + H₂↑। हाइड्रोजन गैस पॉप ध्वनि के साथ जलती है।",
+      "proofPage": 1,
+      "proofLine": 2,
+      "proofExcerpt": "When zinc granules react with dilute hydrochloric acid (HCl), zinc chloride and hydrogen gas are released.",
+      "scertPage": 1,
+      "scertLine": 2,
+      "scertExcerpt": "Jab jasta (zinc) ke dane tanu HCl amla se abhikriya karte hain to hydrogen gas nikalta hai.",
+      "diagramUrl": null,
+      "diagramCaption": ""
     },
     {
-      "proofLine": 3,
       "id": "q2",
-      "questionHi": "लोहे में जंग लगना किस प्रकार की अभिक्रिया का उदाहरण है?",
-      "optionsHi": [
-        "अपचयन",
-        "उदासीनीकरण",
-        "ऑक्सीकरण",
-        "वियोजन"
-      ],
-      "scertExcerpt": "Lohe me jang lagna oxidation abhikriya ka udaharan hai.",
-      "explanationHi": "लोहे में जंग लगना एक ऑक्सीकरण अभिक्रिया है।",
-      "proofExcerpt": "Rusting of iron is a classic example of oxidation reaction forming hydrated iron(III) oxide.",
       "chapterId": "c_sci10_1",
+      "question": "Rusting of iron is an example of which type of reaction?",
+      "questionHi": "लोहे में जंग लगना किस प्रकार की अभिक्रिया का उदाहरण है?",
       "options": [
         "Reduction",
         "Neutralisation",
         "Oxidation",
         "Decomposition"
       ],
-      "question": "Rusting of iron is an example of which type of reaction?",
+      "optionsHi": [
+        "अपचयन",
+        "उदासीनीकरण",
+        "ऑक्सीकरण",
+        "वियोजन"
+      ],
       "correctIndex": 2,
-      "proofPage": 2,
       "explanation": "Rusting of iron is an oxidation reaction forming hydrated iron(III) oxide.",
+      "explanationHi": "लोहे में जंग लगना एक ऑक्सीकरण अभिक्रिया है।",
+      "proofPage": 2,
+      "proofLine": 3,
+      "proofExcerpt": "Rusting of iron is a classic example of oxidation reaction forming hydrated iron(III) oxide.",
+      "scertPage": 1,
       "scertLine": 4,
-      "scertPage": 1
+      "scertExcerpt": "Lohe me jang lagna oxidation abhikriya ka udaharan hai.",
+      "diagramUrl": null,
+      "diagramCaption": ""
     },
     {
-      "proofExcerpt": "Calcium oxide (CaO) is commonly called quicklime.",
-      "scertLine": 3,
-      "scertPage": 1,
-      "scertExcerpt": "Bina bujhe chune (quicklime) ka rasayanik sutra CaO hota hai.",
+      "id": "q3",
+      "chapterId": "c_sci10_1",
+      "question": "What is the chemical formula of quicklime?",
+      "questionHi": "बिना बुझे चूने (क्विकलाइम) का रासायनिक सूत्र क्या है?",
       "options": [
         "CaCO₃",
         "Ca(OH)₂",
         "CaO",
         "CaCl₂"
       ],
-      "proofPage": 1,
-      "chapterId": "c_sci10_1",
-      "explanationHi": "कैल्शियम ऑक्साइड (CaO) को बिना बुझा चूना कहते हैं।",
-      "explanation": "Calcium oxide (CaO) is commonly called quicklime.",
-      "correctIndex": 2,
       "optionsHi": [
         "CaCO₃",
         "Ca(OH)₂",
         "CaO",
         "CaCl₂"
       ],
-      "question": "What is the chemical formula of quicklime?",
-      "questionHi": "बिना बुझे चूने (क्विकलाइम) का रासायनिक सूत्र क्या है?",
+      "correctIndex": 2,
+      "explanation": "Calcium oxide (CaO) is commonly called quicklime.",
+      "explanationHi": "कैल्शियम ऑक्साइड (CaO) को बिना बुझा चूना कहते हैं।",
+      "proofPage": 1,
       "proofLine": 3,
-      "id": "q3"
+      "proofExcerpt": "Calcium oxide (CaO) is commonly called quicklime.",
+      "scertPage": 1,
+      "scertLine": 3,
+      "scertExcerpt": "Bina bujhe chune (quicklime) ka rasayanik sutra CaO hota hai.",
+      "diagramUrl": null,
+      "diagramCaption": ""
     },
     {
       "id": "q4",
-      "explanationHi": "HCF(12, 18) = 6।",
-      "explanation": "HCF(12, 18) = 6.",
       "chapterId": "c_math10_1",
       "question": "What is the HCF of 12 and 18?",
       "questionHi": "12 और 18 का म.स. (HCF) क्या है?",
-      "correctIndex": 2,
       "options": [
         "2",
         "3",
@@ -251,7 +286,18 @@
         "3",
         "6",
         "36"
-      ]
+      ],
+      "correctIndex": 2,
+      "explanation": "HCF(12, 18) = 6.",
+      "explanationHi": "HCF(12, 18) = 6।",
+      "proofPage": null,
+      "proofLine": null,
+      "proofExcerpt": "",
+      "scertPage": null,
+      "scertLine": null,
+      "scertExcerpt": "",
+      "diagramUrl": null,
+      "diagramCaption": ""
     }
   ]
 }
