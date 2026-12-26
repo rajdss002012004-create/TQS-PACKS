@@ -1,0 +1,4365 @@
+{
+  "tqsPackVersion": "2.0",
+  "chapterId": "ncert_class9_geo_ch4_climate_50mcq",
+  "title": "Class 9 Geography - Ch 4: Climate (जलवायु)",
+  "subject": "Geography (NCERT)",
+  "examTag": "BPSC TRE 4.0 - 50 Hard MCQs",
+  "mcqCount": 50,
+  "bookCount": 1,
+  "createdAt": "2026-12-26",
+  "banner": {
+    "title": "THE QUESTION SETTER",
+    "leftSub": "BPSC TRE 4.0 - PRT/TGT",
+    "rightSub": "NCERT PDF PROOF (STUDENT UPLOAD)",
+    "topic": "Class 9 Geography - Ch 4: Climate (जलवायु)",
+    "stripVisible": false,
+    "stripSubject": "Geography (NCERT)",
+    "stripChapter": "Class 9 Geography - Ch 4: Climate (जलवायु)",
+    "stripExamTag": "BPSC TRE 4.0 - 50 Hard MCQs"
+  },
+  "glossary": [
+    [
+      "जलवायु",
+      [
+        "climate"
+      ]
+    ],
+    [
+      "मौसम",
+      [
+        "weather"
+      ]
+    ],
+    [
+      "तापमान",
+      [
+        "temperature"
+      ]
+    ],
+    [
+      "वायुमंडलीय दाब",
+      [
+        "atmospheric pressure"
+      ]
+    ],
+    [
+      "पवन",
+      [
+        "wind",
+        "winds"
+      ]
+    ],
+    [
+      "आर्द्रता",
+      [
+        "humidity",
+        "moisture"
+      ]
+    ],
+    [
+      "वर्षण",
+      [
+        "precipitation"
+      ]
+    ],
+    [
+      "हिमपात",
+      [
+        "snowfall"
+      ]
+    ],
+    [
+      "पवनविमुख ढाल",
+      [
+        "leeward side"
+      ]
+    ],
+    [
+      "उच्चावच",
+      [
+        "relief"
+      ]
+    ],
+    [
+      "अक्षांश",
+      [
+        "latitude"
+      ]
+    ],
+    [
+      "कर्क वृत्त",
+      [
+        "Tropic of Cancer"
+      ]
+    ],
+    [
+      "उष्ण कटिबंधीय",
+      [
+        "tropical"
+      ]
+    ],
+    [
+      "उपोष्ण कटिबंधीय",
+      [
+        "subtropical"
+      ]
+    ],
+    [
+      "उत्तर-पूर्वी व्यापारिक पवनें",
+      [
+        "North-East Trade Winds"
+      ]
+    ],
+    [
+      "कोरिआलिस बल",
+      [
+        "Coriolis force"
+      ]
+    ],
+    [
+      "दक्षिण-पश्चिम मानसून",
+      [
+        "South-West Monsoon"
+      ]
+    ],
+    [
+      "जेट धाराएँ",
+      [
+        "jet streams"
+      ]
+    ],
+    [
+      "क्षोभमंडल",
+      [
+        "troposphere"
+      ]
+    ],
+    [
+      "तिब्बत का पठार",
+      [
+        "Tibetan plateau"
+      ]
+    ],
+    [
+      "मेडागास्कर",
+      [
+        "Madagascar"
+      ]
+    ],
+    [
+      "शीत ऋतु",
+      [
+        "cold weather season",
+        "winter"
+      ]
+    ],
+    [
+      "ग्रीष्म ऋतु",
+      [
+        "hot weather season",
+        "summer"
+      ]
+    ],
+    [
+      "तुषारापात",
+      [
+        "frost"
+      ]
+    ],
+    [
+      "मानसून का आगमन",
+      [
+        "onset of monsoon"
+      ]
+    ],
+    [
+      "मानसून की वापसी",
+      [
+        "retreating monsoon"
+      ]
+    ],
+    [
+      "मानसून गर्त",
+      [
+        "monsoon trough"
+      ]
+    ],
+    [
+      "चक्रवात",
+      [
+        "cyclones"
+      ]
+    ],
+    [
+      "डेल्टा प्रदेश",
+      [
+        "deltas"
+      ]
+    ],
+    [
+      "एकता का परिचायक",
+      [
+        "unifying bond"
+      ]
+    ],
+    [
+      "बाढ़",
+      [
+        "floods"
+      ]
+    ],
+    [
+      "सूखा",
+      [
+        "droughts"
+      ]
+    ],
+    [
+      "उच्च दाब प्रणाली",
+      [
+        "high-pressure system"
+      ]
+    ],
+    [
+      "निम्न दाब",
+      [
+        "low-pressure"
+      ]
+    ]
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "hi": "एक विशाल क्षेत्र में लंबे समयावधि (30 वर्ष से अधिक) में मौसम की अवस्थाओं तथा विविधताओं का कुल योग क्या कहलाता है?",
+      "en": "What is the sum total of weather conditions and variations over a large area for a long period of time (more than 30 years) called?",
+      "optionsHi": [
+        "मौसम (Weather)",
+        "जलवायु (Climate)",
+        "मानसून (Monsoon)",
+        "ऋतु (Season)"
+      ],
+      "optionsEn": [
+        "Weather",
+        "Climate",
+        "Monsoon",
+        "Season"
+      ],
+      "ans": 1,
+      "expHi": "NCERT के अनुसार, एक विशाल क्षेत्र में लंबे समयावधि (30 वर्ष से अधिक) में मौसम की अवस्थाओं तथा विविधताओं का कुल योग ही जलवायु है।",
+      "expEn": "According to NCERT, climate refers to the sum total of weather conditions and variations over a large area for a long period of time (more than 30 years).",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "विशाल क्षेत्र"
+          ],
+          "en": [
+            "large area"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "30 वर्ष से अधिक"
+          ],
+          "en": [
+            "more than 30 years"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "मौसम की अवस्थाओं"
+          ],
+          "en": [
+            "weather conditions"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "जलवायु"
+          ],
+          "en": [
+            "Climate"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "विशाल क्षेत्र",
+          "large area"
+        ],
+        [
+          "30 वर्ष से अधिक",
+          "more than 30 years"
+        ],
+        [
+          "मौसम की अवस्थाओं",
+          "weather conditions"
+        ],
+        [
+          "जलवायु",
+          "Climate"
+        ]
+      ],
+      "proofKeywords": [
+        "30 वर्ष से अधिक",
+        "जलवायु",
+        "मौसम की अवस्थाओं"
+      ]
+    },
+    {
+      "id": 2,
+      "hi": "एक विशेष समय में एक क्षेत्र के वायुमंडल की अवस्था को क्या कहा जाता है?",
+      "en": "What refers to the state of the atmosphere over an area at any point of time?",
+      "optionsHi": [
+        "जलवायु",
+        "मौसम",
+        "वायुदाब",
+        "आर्द्रता"
+      ],
+      "optionsEn": [
+        "Climate",
+        "Weather",
+        "Atmospheric pressure",
+        "Humidity"
+      ],
+      "ans": 1,
+      "expHi": "मौसम एक विशेष समय में एक क्षेत्र के वायुमंडल की अवस्था को बताता है।",
+      "expEn": "Weather refers to the state of the atmosphere over an area at any point of time.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "विशेष समय"
+          ],
+          "en": [
+            "any point of time"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "वायुमंडल की अवस्था"
+          ],
+          "en": [
+            "state of the atmosphere"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "मौसम"
+          ],
+          "en": [
+            "Weather"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "विशेष समय",
+          "any point of time"
+        ],
+        [
+          "वायुमंडल की अवस्था",
+          "state of the atmosphere"
+        ],
+        [
+          "मौसम",
+          "Weather"
+        ]
+      ],
+      "proofKeywords": [
+        "विशेष समय",
+        "वायुमंडल की अवस्था",
+        "मौसम"
+      ]
+    },
+    {
+      "id": 3,
+      "hi": "निम्नलिखित में से कौन-से तत्व मौसम तथा जलवायु दोनों के लिए एक ही होते हैं?",
+      "en": "Which of the following elements are the same for both weather and climate?",
+      "optionsHi": [
+        "तापमान, वायुमंडलीय दाब, पवन, आर्द्रता तथा वर्षण",
+        "केवल तापमान और वर्षण",
+        "केवल पवन और आर्द्रता",
+        "अक्षांश, ऊँचाई और महासागरीय धाराएँ"
+      ],
+      "optionsEn": [
+        "Temperature, atmospheric pressure, wind, humidity and precipitation",
+        "Only temperature and precipitation",
+        "Only wind and humidity",
+        "Latitude, altitude and ocean currents"
+      ],
+      "ans": 0,
+      "expHi": "मौसम तथा जलवायु के तत्व—तापमान, वायुमंडलीय दाब, पवन, आर्द्रता तथा वर्षण—एक ही होते हैं।",
+      "expEn": "The elements of weather and climate are the same: temperature, atmospheric pressure, wind, humidity and precipitation.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "तापमान"
+          ],
+          "en": [
+            "Temperature"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "वायुमंडलीय दाब"
+          ],
+          "en": [
+            "atmospheric pressure"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "पवन"
+          ],
+          "en": [
+            "wind"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "आर्द्रता"
+          ],
+          "en": [
+            "humidity"
+          ]
+        },
+        {
+          "id": "a5",
+          "hi": [
+            "वर्षण"
+          ],
+          "en": [
+            "precipitation"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "तापमान",
+          "Temperature"
+        ],
+        [
+          "वायुमंडलीय दाब",
+          "atmospheric pressure"
+        ],
+        [
+          "पवन",
+          "wind"
+        ],
+        [
+          "आर्द्रता",
+          "humidity"
+        ],
+        [
+          "वर्षण",
+          "precipitation"
+        ]
+      ],
+      "proofKeywords": [
+        "तापमान",
+        "वायुमंडलीय दाब",
+        "पवन",
+        "आर्द्रता",
+        "वर्षण"
+      ]
+    },
+    {
+      "id": 4,
+      "hi": "महीनों के औसत वायुमंडलीय अवस्था के आधार पर वर्ष को किन प्रमुख ऋतुओं में विभाजित किया गया है?",
+      "en": "On the basis of generalised monthly atmospheric conditions, the year is divided into which major seasons?",
+      "optionsHi": [
+        "ग्रीष्म, शीत और वर्षा ऋतु",
+        "केवल ग्रीष्म और शीत ऋतु",
+        "वसंत और शरद ऋतु",
+        "हेमंत और शिशिर ऋतु"
+      ],
+      "optionsEn": [
+        "Summer, winter and rainy seasons",
+        "Only summer and winter seasons",
+        "Spring and autumn seasons",
+        "Pre-winter and late-winter seasons"
+      ],
+      "ans": 0,
+      "expHi": "महीनों के औसत वायुमंडलीय अवस्था के आधार पर वर्ष को ग्रीष्म, शीत या वर्षा ऋतुओं में विभाजित किया गया है।",
+      "expEn": "On the basis of the generalised monthly atmospheric conditions, the year is divided into seasons such as winter, summer or rainy seasons.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "औसत वायुमंडलीय अवस्था"
+          ],
+          "en": [
+            "monthly atmospheric conditions"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "ग्रीष्म"
+          ],
+          "en": [
+            "summer"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "शीत"
+          ],
+          "en": [
+            "winter"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "वर्षा ऋतु"
+          ],
+          "en": [
+            "rainy seasons"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "औसत वायुमंडलीय अवस्था",
+          "monthly atmospheric conditions"
+        ],
+        [
+          "ग्रीष्म",
+          "summer"
+        ],
+        [
+          "शीत",
+          "winter"
+        ],
+        [
+          "वर्षा ऋतु",
+          "rainy seasons"
+        ]
+      ],
+      "proofKeywords": [
+        "औसत वायुमंडलीय अवस्था",
+        "ग्रीष्म",
+        "शीत",
+        "वर्षा ऋतु"
+      ]
+    },
+    {
+      "id": 5,
+      "hi": "हिमालय में वर्षण अधिकतर किस रूप में होता है?",
+      "en": "In the Himalayas, precipitation is mostly in which form?",
+      "optionsHi": [
+        "वर्षा (Rain)",
+        "हिम (Snowfall)",
+        "ओला (Hail)",
+        "ओस (Dew)"
+      ],
+      "optionsEn": [
+        "Rain",
+        "Snowfall",
+        "Hail",
+        "Dew"
+      ],
+      "ans": 1,
+      "expHi": "हिमालय में वर्षण अधिकतर हिम (बर्फ) के रूप में होता है तथा देश के शेष भाग में यह वर्षा के रूप में होता है।",
+      "expEn": "Precipitation is mostly in the form of snowfall in the upper parts of the Himalayas, whereas it rains over the rest of the country.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "हिमालय"
+          ],
+          "en": [
+            "Himalayas"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "वर्षण"
+          ],
+          "en": [
+            "precipitation"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "हिम"
+          ],
+          "en": [
+            "snowfall"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "हिमालय",
+          "Himalayas"
+        ],
+        [
+          "वर्षण",
+          "precipitation"
+        ],
+        [
+          "हिम",
+          "snowfall"
+        ]
+      ],
+      "proofKeywords": [
+        "हिमालय में वर्षण",
+        "हिम के रूप में"
+      ]
+    },
+    {
+      "id": 6,
+      "hi": "भारत में वार्षिक वर्षण में भिन्नता मेघालय में 400 से.मी. से लेकर लद्दाख एवं पश्चिमी राजस्थान में कितनी होती है?",
+      "en": "Annual precipitation in India varies from over 400 cm in Meghalaya to less than how much in Ladakh and western Rajasthan?",
+      "optionsHi": [
+        "50 से.मी. से कम",
+        "25 से.मी. से कम",
+        "10 से.मी. से भी कम",
+        "100 से.मी. से कम"
+      ],
+      "optionsEn": [
+        "Less than 50 cm",
+        "Less than 25 cm",
+        "Less than 10 cm",
+        "Less than 100 cm"
+      ],
+      "ans": 2,
+      "expHi": "वार्षिक वर्षण में भिन्नता मेघालय में 400 से.मी. से लेकर लद्दाख एवं पश्चिमी राजस्थान में 10 से.मी. से भी कम होती है।",
+      "expEn": "The annual precipitation varies from over 400 cm in Meghalaya to less than 10 cm in Ladakh and western Rajasthan.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "मेघालय"
+          ],
+          "en": [
+            "Meghalaya"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "400 से.मी."
+          ],
+          "en": [
+            "400 cm"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "लद्दाख"
+          ],
+          "en": [
+            "Ladakh"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "पश्चिमी राजस्थान"
+          ],
+          "en": [
+            "western Rajasthan"
+          ]
+        },
+        {
+          "id": "a5",
+          "hi": [
+            "10 से.मी."
+          ],
+          "en": [
+            "10 cm"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "मेघालय",
+          "Meghalaya"
+        ],
+        [
+          "400 से.मी.",
+          "400 cm"
+        ],
+        [
+          "लद्दाख",
+          "Ladakh"
+        ],
+        [
+          "पश्चिमी राजस्थान",
+          "western Rajasthan"
+        ],
+        [
+          "10 से.मी.",
+          "10 cm"
+        ]
+      ],
+      "proofKeywords": [
+        "मेघालय में 400",
+        "लद्दाख",
+        "पश्चिमी राजस्थान",
+        "10 से.मी."
+      ]
+    },
+    {
+      "id": 7,
+      "hi": "देश के अधिकतर भागों में वर्षा किन महीनों के बीच होती है?",
+      "en": "Most parts of the country receive rainfall during which months?",
+      "optionsHi": [
+        "मार्च से मई",
+        "जून से सितंबर",
+        "अक्टूबर से दिसंबर",
+        "जनवरी से मार्च"
+      ],
+      "optionsEn": [
+        "March to May",
+        "June to September",
+        "October to December",
+        "January to March"
+      ],
+      "ans": 1,
+      "expHi": "देश के अधिकतर भागों में जून से सितंबर तक वर्षा होती है।",
+      "expEn": "Most parts of the country receive rainfall from June to September.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "अधिकतर भागों"
+          ],
+          "en": [
+            "Most parts"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "जून से सितंबर"
+          ],
+          "en": [
+            "June to September"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "वर्षा"
+          ],
+          "en": [
+            "rainfall"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "अधिकतर भागों",
+          "Most parts"
+        ],
+        [
+          "जून से सितंबर",
+          "June to September"
+        ],
+        [
+          "वर्षा",
+          "rainfall"
+        ]
+      ],
+      "proofKeywords": [
+        "जून से सितंबर तक वर्षा"
+      ]
+    },
+    {
+      "id": 8,
+      "hi": "तमिलनाडु तट पर अधिकतर वर्षा किन महीनों में होती है?",
+      "en": "The Tamil Nadu coast gets a large portion of its rain during which months?",
+      "optionsHi": [
+        "जून एवं जुलाई",
+        "अगस्त एवं सितंबर",
+        "अक्टूबर एवं नवंबर",
+        "जनवरी एवं फरवरी"
+      ],
+      "optionsEn": [
+        "June and July",
+        "August and September",
+        "October and November",
+        "January and February"
+      ],
+      "ans": 2,
+      "expHi": "तमिलनाडु तट पर अधिकतर वर्षा अक्टूबर एवं नवंबर महीनों में होती है।",
+      "expEn": "Some parts like the Tamil Nadu coast get a large portion of their rain during October and November.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "तमिलनाडु तट"
+          ],
+          "en": [
+            "Tamil Nadu coast"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "अक्टूबर एवं नवंबर"
+          ],
+          "en": [
+            "October and November"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "अधिकतर वर्षा"
+          ],
+          "en": [
+            "large portion of their rain"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "तमिलनाडु तट",
+          "Tamil Nadu coast"
+        ],
+        [
+          "अक्टूबर एवं नवंबर",
+          "October and November"
+        ],
+        [
+          "अधिकतर वर्षा",
+          "large portion of their rain"
+        ]
+      ],
+      "proofKeywords": [
+        "तमिलनाडु तट",
+        "अक्टूबर एवं नवंबर"
+      ]
+    },
+    {
+      "id": 9,
+      "hi": "पर्वतों के पवनविमुख (Leeward) ढाल की क्या विशेषता होती है?",
+      "en": "What is the characteristic of the leeward side of mountains?",
+      "optionsHi": [
+        "वहाँ अत्यधिक वर्षा होती है",
+        "वे अपेक्षाकृत सूखे रहते हैं",
+        "वहाँ वर्ष भर हिमपात होता है",
+        "वहाँ चक्रवात अधिक आते हैं"
+      ],
+      "optionsEn": [
+        "They receive heavy rainfall",
+        "They remain relatively dry",
+        "They experience snowfall all year",
+        "They experience frequent cyclones"
+      ],
+      "ans": 1,
+      "expHi": "ऊँचे पर्वत वर्षा लाने वाली वायु के रास्तों को रोकते हैं, जिससे पवनविमुख ढाल अपेक्षाकृत सूखे रहते हैं।",
+      "expEn": "High mountains act as barriers for rain-bearing winds, leaving the leeward side of mountains relatively dry.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "पवनविमुख ढाल"
+          ],
+          "en": [
+            "leeward side"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "अपेक्षाकृत सूखे"
+          ],
+          "en": [
+            "relatively dry"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "पर्वतों"
+          ],
+          "en": [
+            "mountains"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "पवनविमुख ढाल",
+          "leeward side"
+        ],
+        [
+          "अपेक्षाकृत सूखे",
+          "relatively dry"
+        ],
+        [
+          "पर्वतों",
+          "mountains"
+        ]
+      ],
+      "proofKeywords": [
+        "पवनविमुख ढाल",
+        "अपेक्षाकृत सूखे"
+      ]
+    },
+    {
+      "id": 10,
+      "hi": "कर्क वृत्त (Tropic of Cancer) भारत के मध्य भाग में पश्चिम से पूर्व तक किन दो क्षेत्रों से होकर गुजरती है?",
+      "en": "The Tropic of Cancer passes through the middle of the country from which western region to which eastern state?",
+      "optionsHi": [
+        "कच्छ के रन से मिजोरम तक",
+        "जैसलमेर से अरुणाचल प्रदेश तक",
+        "मुंबई से असम तक",
+        "सूरत से मणिपुर तक"
+      ],
+      "optionsEn": [
+        "From the Rann of Kuchchh to Mizoram",
+        "From Jaisalmer to Arunachal Pradesh",
+        "From Mumbai to Assam",
+        "From Surat to Manipur"
+      ],
+      "ans": 0,
+      "expHi": "कर्क वृत्त देश के मध्य भाग, पश्चिम में कच्छ के रन से लेकर पूर्व में मिजोरम से होकर गुजरती है।",
+      "expEn": "The Tropic of Cancer passes through the middle of the country from the Rann of Kuchchh in the west to Mizoram in the east.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "कर्क वृत्त"
+          ],
+          "en": [
+            "Tropic of Cancer"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "कच्छ के रन"
+          ],
+          "en": [
+            "Rann of Kuchchh"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "मिजोरम"
+          ],
+          "en": [
+            "Mizoram"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "कर्क वृत्त",
+          "Tropic of Cancer"
+        ],
+        [
+          "कच्छ के रन",
+          "Rann of Kuchchh"
+        ],
+        [
+          "मिजोरम",
+          "Mizoram"
+        ]
+      ],
+      "proofKeywords": [
+        "कर्क वृत्त",
+        "कच्छ के रन",
+        "मिजोरम"
+      ]
+    },
+    {
+      "id": 11,
+      "hi": "कर्क वृत्त के संदर्भ में भारत की जलवायु के बारे में कौन-सा कथन सही है?",
+      "en": "Which statement is correct about India's climate with respect to the Tropic of Cancer?",
+      "optionsHi": [
+        "केवल उष्ण कटिबंधीय विशेषताएँ हैं",
+        "केवल उपोष्ण कटिबंधीय विशेषताएँ हैं",
+        "उष्ण कटिबंधीय एवं उपोष्ण कटिबंधीय दोनों की विशेषताएँ उपस्थित हैं",
+        "केवल शीत कटिबंधीय विशेषताएँ हैं"
+      ],
+      "optionsEn": [
+        "Only tropical characteristics are present",
+        "Only subtropical characteristics are present",
+        "Characteristics of both tropical and subtropical climates are present",
+        "Only frigid zone characteristics are present"
+      ],
+      "ans": 2,
+      "expHi": "देश का लगभग आधा भाग कर्क वृत्त के दक्षिण में (उष्ण कटिबंधीय) और शेष उत्तर में (उपोष्ण कटिबंधीय) स्थित है, इसलिए भारत की जलवायु में दोनों की विशेषताएँ हैं।",
+      "expEn": "Almost half of the country lying south of the Tropic of Cancer belongs to the tropical area and the remaining north lies in the sub-tropics, so India's climate has characteristics of both.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "उष्ण कटिबंधीय"
+          ],
+          "en": [
+            "tropical"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "उपोष्ण कटिबंधीय"
+          ],
+          "en": [
+            "subtropical"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "दोनों की विशेषताएँ"
+          ],
+          "en": [
+            "characteristics of both"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "उष्ण कटिबंधीय",
+          "tropical"
+        ],
+        [
+          "उपोष्ण कटिबंधीय",
+          "subtropical"
+        ],
+        [
+          "दोनों की विशेषताएँ",
+          "characteristics of both"
+        ]
+      ],
+      "proofKeywords": [
+        "उष्ण कटिबंधीय",
+        "उपोष्ण कटिबंधीय"
+      ]
+    },
+    {
+      "id": 12,
+      "hi": "भारत किस पवन क्षेत्र में स्थित है?",
+      "en": "India lies in the region of which winds?",
+      "optionsHi": [
+        "दक्षिण-पूर्वी व्यापारिक पवनें",
+        "उत्तर-पूर्वी व्यापारिक पवनें (North-East Trade Winds)",
+        "पश्चिमी ध्रुवीय पवनें",
+        "दक्षिण-पश्चिमी व्यापारिक पवनें"
+      ],
+      "optionsEn": [
+        "South-East Trade Winds",
+        "North-East Trade Winds",
+        "Western Polar Winds",
+        "South-West Trade Winds"
+      ],
+      "ans": 1,
+      "expHi": "भारत उत्तर-पूर्वी व्यापारिक पवनों (Trade Winds) वाले क्षेत्र में स्थित है।",
+      "expEn": "India lies in the region of north easterly winds (North-East Trade Winds).",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "उत्तर-पूर्वी व्यापारिक पवनें"
+          ],
+          "en": [
+            "North-East Trade Winds"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "क्षेत्र में स्थित"
+          ],
+          "en": [
+            "lies in the region"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "उत्तर-पूर्वी व्यापारिक पवनें",
+          "North-East Trade Winds"
+        ],
+        [
+          "क्षेत्र में स्थित",
+          "lies in the region"
+        ]
+      ],
+      "proofKeywords": [
+        "उत्तर-पूर्वी व्यापारिक पवनों",
+        "Trade Winds"
+      ]
+    },
+    {
+      "id": 13,
+      "hi": "उत्तर-पूर्वी व्यापारिक पवनें उत्तरी गोलार्द्ध में किस बल के कारण दाहिनी ओर विक्षेपित होती हैं?",
+      "en": "Due to which force are the north-easterly winds deflected to the right in the Northern Hemisphere?",
+      "optionsHi": [
+        "गुरुत्वाकर्षण बल",
+        "कोरिआलिस बल (Coriolis force)",
+        "अपकेंद्रीय बल",
+        "घर्षण बल"
+      ],
+      "optionsEn": [
+        "Gravitational force",
+        "Coriolis force",
+        "Centrifugal force",
+        "Frictional force"
+      ],
+      "ans": 1,
+      "expHi": "ये पवनें दक्षिण की ओर बहती हुई कोरिआलिस बल के कारण दाहिनी ओर विक्षेपित होकर विषुवतीय निम्न दाब वाले क्षेत्रों की ओर बढ़ती हैं।",
+      "expEn": "These winds blow southwards, get deflected to the right due to the Coriolis force, and move towards the equatorial low-pressure area.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "कोरिआलिस बल"
+          ],
+          "en": [
+            "Coriolis force"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "दाहिनी ओर विक्षेपित"
+          ],
+          "en": [
+            "deflected to the right"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "विषुवतीय निम्न दाब"
+          ],
+          "en": [
+            "equatorial low-pressure"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "कोरिआलिस बल",
+          "Coriolis force"
+        ],
+        [
+          "दाहिनी ओर विक्षेपित",
+          "deflected to the right"
+        ],
+        [
+          "विषुवतीय निम्न दाब",
+          "equatorial low-pressure"
+        ]
+      ],
+      "proofKeywords": [
+        "कोरिआलिस बल",
+        "दाहिनी ओर विक्षेपित"
+      ]
+    },
+    {
+      "id": 14,
+      "hi": "उत्तर-पूर्वी व्यापारिक पवनों द्वारा वर्षा कम या नहीं होने का मुख्य कारण क्या है?",
+      "en": "What is the main reason that North-East Trade Winds bring little or no rain?",
+      "optionsHi": [
+        "ये अत्यधिक ऊँचाई पर बहती हैं",
+        "ये स्थलीय भागों पर उत्पन्न होती हैं एवं बहती हैं, जिससे इनमें नमी बहुत कम होती है",
+        "ये महासागरों के ऊपर से बहती हैं",
+        "इनकी गति बहुत धीमी होती है"
+      ],
+      "optionsEn": [
+        "They blow at very high altitudes",
+        "They originate and blow over land, so they carry very little moisture",
+        "They blow over warm oceans",
+        "Their speed is very slow"
+      ],
+      "ans": 1,
+      "expHi": "सामान्यतः इन पवनों में नमी की मात्रा बहुत कम होती है, क्योंकि ये स्थलीय भागों पर उत्पन्न होती हैं एवं बहती हैं।",
+      "expEn": "Generally, these winds carry little moisture as they originate and blow over land; therefore, they bring little or no rain.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "स्थलीय भागों"
+          ],
+          "en": [
+            "over land"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "नमी की मात्रा बहुत कम"
+          ],
+          "en": [
+            "very little moisture"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "वर्षा कम"
+          ],
+          "en": [
+            "little or no rain"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "स्थलीय भागों",
+          "over land"
+        ],
+        [
+          "नमी की मात्रा बहुत कम",
+          "very little moisture"
+        ],
+        [
+          "वर्षा कम",
+          "little or no rain"
+        ]
+      ],
+      "proofKeywords": [
+        "स्थलीय भागों पर उत्पन्न",
+        "नमी की मात्रा बहुत कम"
+      ]
+    },
+    {
+      "id": 15,
+      "hi": "भारत की मुख्य भूमि पर वर्षा करने वाली दक्षिण-पश्चिम मानसून पवनें नमी कहाँ से ग्रहण करती हैं?",
+      "en": "From where do the South-West Monsoon winds gather moisture before bringing widespread rainfall over the mainland of India?",
+      "optionsHi": [
+        "तिब्बत के पठार से",
+        "कोष्ण (गर्म) महासागरों के ऊपर से बहकर",
+        "थार मरुस्थल से",
+        "हिमालय के हिमनदों से"
+      ],
+      "optionsEn": [
+        "From the Tibetan Plateau",
+        "By blowing over the warm oceans",
+        "From the Thar Desert",
+        "From Himalayan glaciers"
+      ],
+      "ans": 1,
+      "expHi": "दक्षिण-पश्चिम मानसून पवनें कोष्ण महासागरों के ऊपर से बहती हैं, नमी ग्रहण करती हैं तथा भारत की मुख्य भूमि पर वर्षा करती हैं।",
+      "expEn": "These winds blow over the warm oceans, gather moisture and bring widespread rainfall over the mainland of India.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "दक्षिण-पश्चिम मानसून"
+          ],
+          "en": [
+            "South-West Monsoon"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "कोष्ण महासागरों"
+          ],
+          "en": [
+            "warm oceans"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "नमी ग्रहण"
+          ],
+          "en": [
+            "gather moisture"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "दक्षिण-पश्चिम मानसून",
+          "South-West Monsoon"
+        ],
+        [
+          "कोष्ण महासागरों",
+          "warm oceans"
+        ],
+        [
+          "नमी ग्रहण",
+          "gather moisture"
+        ]
+      ],
+      "proofKeywords": [
+        "दक्षिण-पश्चिम मानसून",
+        "कोष्ण महासागरों",
+        "नमी ग्रहण"
+      ]
+    },
+    {
+      "id": 16,
+      "hi": "उपोष्ण कटिबंधीय पश्चिमी जेट धाराएँ लगभग किन अक्षांशों के बीच स्थित होती हैं?",
+      "en": "Subtropical westerly jet streams are located approximately over which latitudes?",
+      "optionsHi": [
+        "10° से 15° उत्तर",
+        "27° से 30° उत्तर",
+        "45° से 50° उत्तर",
+        "0° से 5° उत्तर"
+      ],
+      "optionsEn": [
+        "10° to 15° North",
+        "27° to 30° North",
+        "45° to 50° North",
+        "0° to 5° North"
+      ],
+      "ans": 1,
+      "expHi": "जेट धाराएँ लगभग 27° से 30° उत्तर अक्षांशों के बीच स्थित होती हैं, इसलिए इन्हें उपोष्ण कटिबंधीय पश्चिमी जेट धाराएँ कहा जाता है।",
+      "expEn": "These jet streams are located approximately over 27°–30° north latitude; therefore, they are known as subtropical westerly jet streams.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "जेट धाराएँ"
+          ],
+          "en": [
+            "jet streams"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "27° से 30° उत्तर"
+          ],
+          "en": [
+            "27°–30° north"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "उपोष्ण कटिबंधीय पश्चिमी"
+          ],
+          "en": [
+            "subtropical westerly"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "जेट धाराएँ",
+          "jet streams"
+        ],
+        [
+          "27° से 30° उत्तर",
+          "27°–30° north"
+        ],
+        [
+          "उपोष्ण कटिबंधीय पश्चिमी",
+          "subtropical westerly"
+        ]
+      ],
+      "proofKeywords": [
+        "27° से 30° उत्तर",
+        "उपोष्ण कटिबंधीय पश्चिमी जेट धाराएँ"
+      ]
+    },
+    {
+      "id": 17,
+      "hi": "जेट धाराएँ क्षोभमंडल में कितनी ऊँचाई पर बहने वाली संकरी पट्टी की पश्चिमी हवाएँ होती हैं?",
+      "en": "At what altitude in the troposphere do jet streams blow as a narrow belt of high-altitude westerly winds?",
+      "optionsHi": [
+        "2,000 मीटर से अधिक",
+        "5,000 मीटर से अधिक",
+        "12,000 मीटर से अधिक",
+        "30,000 मीटर से अधिक"
+      ],
+      "optionsEn": [
+        "Above 2,000 m",
+        "Above 5,000 m",
+        "Above 12,000 m",
+        "Above 30,000 m"
+      ],
+      "ans": 2,
+      "expHi": "जेट धाराएँ एक संकरी पट्टी में स्थित क्षोभमंडल में अत्यधिक ऊँचाई (12,000 मीटर से अधिक) वाली पश्चिमी हवाएँ होती हैं।",
+      "expEn": "Jet streams are a narrow belt of high altitude (above 12,000 m) westerly winds in the troposphere.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "क्षोभमंडल"
+          ],
+          "en": [
+            "troposphere"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "12,000 मीटर से अधिक"
+          ],
+          "en": [
+            "above 12,000 m"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "संकरी पट्टी"
+          ],
+          "en": [
+            "narrow belt"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "क्षोभमंडल",
+          "troposphere"
+        ],
+        [
+          "12,000 मीटर से अधिक",
+          "above 12,000 m"
+        ],
+        [
+          "संकरी पट्टी",
+          "narrow belt"
+        ]
+      ],
+      "proofKeywords": [
+        "क्षोभमंडल",
+        "12,000 मीटर से अधिक"
+      ]
+    },
+    {
+      "id": 18,
+      "hi": "जेट धाराओं की गति गर्मी और सर्दी में क्रमशः कितनी होती है?",
+      "en": "What is the speed of jet streams in summer and winter respectively?",
+      "optionsHi": [
+        "गर्मी में 110 कि.मी./घंटा एवं सर्दी में 184 कि.मी./घंटा",
+        "गर्मी में 184 कि.मी./घंटा एवं सर्दी में 110 कि.मी./घंटा",
+        "गर्मी में 50 कि.मी./घंटा एवं सर्दी में 90 कि.मी./घंटा",
+        "दोनों ऋतुओं में 150 कि.मी./घंटा"
+      ],
+      "optionsEn": [
+        "110 km/h in summer and 184 km/h in winter",
+        "184 km/h in summer and 110 km/h in winter",
+        "50 km/h in summer and 90 km/h in winter",
+        "150 km/h in both seasons"
+      ],
+      "ans": 0,
+      "expHi": "जेट धाराओं की गति गर्मी में लगभग 110 कि.मी. प्रति घंटा एवं सर्दी में लगभग 184 कि.मी. प्रति घंटा होती है।",
+      "expEn": "Their speed varies from about 110 km/h in summer to about 184 km/h in winter.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "110 कि.मी./घंटा"
+          ],
+          "en": [
+            "110 km/h"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "184 कि.मी./घंटा"
+          ],
+          "en": [
+            "184 km/h"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "गर्मी"
+          ],
+          "en": [
+            "summer"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "सर्दी"
+          ],
+          "en": [
+            "winter"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "110 कि.मी./घंटा",
+          "110 km/h"
+        ],
+        [
+          "184 कि.मी./घंटा",
+          "184 km/h"
+        ],
+        [
+          "गर्मी",
+          "summer"
+        ],
+        [
+          "सर्दी",
+          "winter"
+        ]
+      ],
+      "proofKeywords": [
+        "110 कि.मी. प्रति घंटा",
+        "184 कि.मी. प्रति घंटा"
+      ]
+    },
+    {
+      "id": 19,
+      "hi": "सबसे स्थिर जेट धाराएँ कौन-सी मानी जाती हैं?",
+      "en": "Which are the most constant jet streams identified?",
+      "optionsHi": [
+        "ध्रुवीय और विषुवतीय जेट धाराएँ",
+        "मध्य अक्षांशीय एवं उपोष्ण कटिबंधीय जेट धाराएँ",
+        "केवल पूर्वी जेट धाराएँ",
+        "केवल दक्षिणी जेट धाराएँ"
+      ],
+      "optionsEn": [
+        "Polar and equatorial jet streams",
+        "Mid-latitude and subtropical jet streams",
+        "Only easterly jet streams",
+        "Only southern jet streams"
+      ],
+      "ans": 1,
+      "expHi": "बहुत-सी अलग-अलग जेट धाराओं को पहचाना गया है, जिनमें सबसे स्थिर मध्य अक्षांशीय एवं उपोष्ण कटिबंधीय जेट धाराएँ हैं।",
+      "expEn": "A number of separate jet streams have been identified; the most constant are the mid-latitude and the subtropical jet streams.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "सबसे स्थिर"
+          ],
+          "en": [
+            "most constant"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "मध्य अक्षांशीय"
+          ],
+          "en": [
+            "mid-latitude"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "उपोष्ण कटिबंधीय"
+          ],
+          "en": [
+            "subtropical"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "सबसे स्थिर",
+          "most constant"
+        ],
+        [
+          "मध्य अक्षांशीय",
+          "mid-latitude"
+        ],
+        [
+          "उपोष्ण कटिबंधीय",
+          "subtropical"
+        ]
+      ],
+      "proofKeywords": [
+        "सबसे स्थिर",
+        "मध्य अक्षांशीय",
+        "उपोष्ण कटिबंधीय"
+      ]
+    },
+    {
+      "id": 20,
+      "hi": "हिंद महासागर में मेडागास्कर के पूर्व लगभग 20° दक्षिण अक्षांश के ऊपर उच्च दाब वाले क्षेत्र का भारतीय मानसून पर क्या प्रभाव पड़ता है?",
+      "en": "How does the high-pressure area east of Madagascar (approximately at 20°S over the Indian Ocean) affect the Indian Monsoon?",
+      "optionsHi": [
+        "इसका कोई प्रभाव नहीं पड़ता",
+        "इस उच्च दाब क्षेत्र की स्थिति एवं तीव्रता भारतीय मानसून को प्रभावित करती है",
+        "यह केवल शीत ऋतु में हिमपात कराता है",
+        "यह केवल तमिलनाडु में सूखा लाता है"
+      ],
+      "optionsEn": [
+        "It has no effect",
+        "The intensity and position of this high-pressure area affects the Indian Monsoon",
+        "It only causes snowfall in winter",
+        "It only causes drought in Tamil Nadu"
+      ],
+      "ans": 1,
+      "expHi": "हिंद महासागर में मेडागास्कर के पूर्व लगभग 20° दक्षिण अक्षांश के ऊपर उच्च दाब वाला क्षेत्र होता है, जिसकी स्थिति एवं तीव्रता भारतीय मानसून को प्रभावित करती है।",
+      "expEn": "The presence of the high-pressure area, east of Madagascar, approximately at 20°S over the Indian Ocean—its intensity and position affects the Indian Monsoon.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "मेडागास्कर के पूर्व"
+          ],
+          "en": [
+            "east of Madagascar"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "20° दक्षिण अक्षांश"
+          ],
+          "en": [
+            "20°S"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "उच्च दाब"
+          ],
+          "en": [
+            "high-pressure"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "भारतीय मानसून"
+          ],
+          "en": [
+            "Indian Monsoon"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "मेडागास्कर के पूर्व",
+          "east of Madagascar"
+        ],
+        [
+          "20° दक्षिण अक्षांश",
+          "20°S"
+        ],
+        [
+          "उच्च दाब",
+          "high-pressure"
+        ],
+        [
+          "भारतीय मानसून",
+          "Indian Monsoon"
+        ]
+      ],
+      "proofKeywords": [
+        "मेडागास्कर के पूर्व",
+        "20° दक्षिण",
+        "उच्च दाब"
+      ]
+    },
+    {
+      "id": 21,
+      "hi": "ग्रीष्म ऋतु में तिब्बत का पठार बहुत अधिक गर्म होने पर समुद्र तल से लगभग कितनी ऊँचाई पर तीव्र ऊर्ध्वाधर वायु धाराओं एवं उच्च दाब का निर्माण होता है?",
+      "en": "During summer, when the Tibetan plateau gets intensely heated, strong vertical air currents and low/high pressure formation occurs at about what altitude above sea level?",
+      "optionsHi": [
+        "लगभग 3 कि.मी.",
+        "लगभग 6 कि.मी.",
+        "लगभग 9 कि.मी.",
+        "लगभग 15 कि.मी."
+      ],
+      "optionsEn": [
+        "About 3 km",
+        "About 6 km",
+        "About 9 km",
+        "About 15 km"
+      ],
+      "ans": 2,
+      "expHi": "ग्रीष्म ऋतु में तिब्बत का पठार बहुत अधिक गर्म हो जाता है, जिसके परिणामस्वरूप पठार के ऊपर समुद्र तल से लगभग 9 कि.मी. की ऊँचाई पर तीव्र ऊर्ध्वाधर वायु धाराओं का निर्माण होता है।",
+      "expEn": "The Tibetan plateau gets intensely heated during summer, which results in strong vertical air currents at about 9 km above sea level.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "तिब्बत का पठार"
+          ],
+          "en": [
+            "Tibetan plateau"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "9 कि.मी."
+          ],
+          "en": [
+            "9 km"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "ऊर्ध्वाधर वायु धाराओं"
+          ],
+          "en": [
+            "vertical air currents"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "तिब्बत का पठार",
+          "Tibetan plateau"
+        ],
+        [
+          "9 कि.मी.",
+          "9 km"
+        ],
+        [
+          "ऊर्ध्वाधर वायु धाराओं",
+          "vertical air currents"
+        ]
+      ],
+      "proofKeywords": [
+        "तिब्बत का पठार",
+        "9 कि.मी."
+      ]
+    },
+    {
+      "id": 22,
+      "hi": "ग्रीष्म ऋतु में भारतीय प्रायद्वीप के ऊपर किस जेट धारा का प्रभाव होता है?",
+      "en": "Which jet stream influences the Indian peninsula during summer?",
+      "optionsHi": [
+        "उपोष्ण कटिबंधीय पश्चिमी जेट धारा",
+        "उष्ण कटिबंधीय पूर्वी जेट धारा (Tropical Easterly Jet Stream)",
+        "ध्रुवीय जेट धारा",
+        "दक्षिणी पश्चिमी जेट धारा"
+      ],
+      "optionsEn": [
+        "Subtropical Westerly Jet Stream",
+        "Tropical Easterly Jet Stream",
+        "Polar Jet Stream",
+        "Southern Westerly Jet Stream"
+      ],
+      "ans": 1,
+      "expHi": "ग्रीष्म ऋतु में हिमालय के उत्तर-पश्चिमी जेट धाराओं का तथा भारतीय प्रायद्वीप के ऊपर उष्ण कटिबंधीय पूर्वी जेट धाराओं का प्रभाव होता है।",
+      "expEn": "During summer, the westerly jet stream moves north of the Himalayas and the tropical easterly jet stream is present over the Indian peninsula.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "भारतीय प्रायद्वीप"
+          ],
+          "en": [
+            "Indian peninsula"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "उष्ण कटिबंधीय पूर्वी जेट धारा"
+          ],
+          "en": [
+            "tropical easterly jet stream"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "ग्रीष्म ऋतु"
+          ],
+          "en": [
+            "summer"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "भारतीय प्रायद्वीप",
+          "Indian peninsula"
+        ],
+        [
+          "उष्ण कटिबंधीय पूर्वी जेट धारा",
+          "tropical easterly jet stream"
+        ],
+        [
+          "ग्रीष्म ऋतु",
+          "summer"
+        ]
+      ],
+      "proofKeywords": [
+        "भारतीय प्रायद्वीप",
+        "उष्ण कटिबंधीय पूर्वी जेट धाराओं"
+      ]
+    },
+    {
+      "id": 23,
+      "hi": "उत्तरी भारत में शीत ऋतु कब से कब तक रहती है?",
+      "en": "When does the cold weather season begin and last in northern India?",
+      "optionsHi": [
+        "अक्टूबर से दिसंबर",
+        "मध्य नवंबर से फरवरी तक",
+        "दिसंबर से मार्च तक",
+        "नवंबर से जनवरी तक"
+      ],
+      "optionsEn": [
+        "October to December",
+        "Mid-November to February",
+        "December to March",
+        "November to January"
+      ],
+      "ans": 1,
+      "expHi": "उत्तरी भारत में शीत ऋतु मध्य नवंबर से आरंभ होकर फरवरी तक रहती है।",
+      "expEn": "The cold weather season begins from mid-November in northern India and stays till February.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "शीत ऋतु"
+          ],
+          "en": [
+            "cold weather season"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "मध्य नवंबर"
+          ],
+          "en": [
+            "mid-November"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "फरवरी तक"
+          ],
+          "en": [
+            "till February"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "शीत ऋतु",
+          "cold weather season"
+        ],
+        [
+          "मध्य नवंबर",
+          "mid-November"
+        ],
+        [
+          "फरवरी तक",
+          "till February"
+        ]
+      ],
+      "proofKeywords": [
+        "शीत ऋतु",
+        "मध्य नवंबर",
+        "फरवरी"
+      ]
+    },
+    {
+      "id": 24,
+      "hi": "भारत के उत्तरी भाग में सबसे ठंडे महीने कौन-से होते हैं?",
+      "en": "Which are the coldest months in the northern part of India?",
+      "optionsHi": [
+        "नवंबर एवं दिसंबर",
+        "दिसंबर एवं जनवरी",
+        "जनवरी एवं फरवरी",
+        "अक्टूबर एवं नवंबर"
+      ],
+      "optionsEn": [
+        "November and December",
+        "December and January",
+        "January and February",
+        "October and November"
+      ],
+      "ans": 1,
+      "expHi": "भारत के उत्तरी भाग में दिसंबर एवं जनवरी सबसे ठंडे महीने होते हैं।",
+      "expEn": "December and January are the coldest months in the northern part of India.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "दिसंबर एवं जनवरी"
+          ],
+          "en": [
+            "December and January"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "सबसे ठंडे महीने"
+          ],
+          "en": [
+            "coldest months"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "दिसंबर एवं जनवरी",
+          "December and January"
+        ],
+        [
+          "सबसे ठंडे महीने",
+          "coldest months"
+        ]
+      ],
+      "proofKeywords": [
+        "दिसंबर एवं जनवरी",
+        "सबसे ठंडे महीने"
+      ]
+    },
+    {
+      "id": 25,
+      "hi": "शीत ऋतु में भारत में तापमान दक्षिण से उत्तर की ओर बढ़ने पर कैसा होता है?",
+      "en": "How does temperature change from south to north in India during the winter season?",
+      "optionsHi": [
+        "बढ़ता जाता है",
+        "घटता जाता है",
+        "समान रहता है",
+        "पहले बढ़ता है फिर घटता है"
+      ],
+      "optionsEn": [
+        "Increases",
+        "Decreases",
+        "Remains the same",
+        "First increases then decreases"
+      ],
+      "ans": 1,
+      "expHi": "शीत ऋतु में तापमान दक्षिण से उत्तर की ओर बढ़ने पर घटता जाता है।",
+      "expEn": "During winter, the temperature decreases from south to the north.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "दक्षिण से उत्तर"
+          ],
+          "en": [
+            "south to the north"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "घटता जाता है"
+          ],
+          "en": [
+            "decreases"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "दक्षिण से उत्तर",
+          "south to the north"
+        ],
+        [
+          "घटता जाता है",
+          "decreases"
+        ]
+      ],
+      "proofKeywords": [
+        "दक्षिण से उत्तर",
+        "घटता जाता है"
+      ]
+    },
+    {
+      "id": 26,
+      "hi": "शीत ऋतु में पूर्वी तट पर चेन्नई का औसत तापमान कितना होता है?",
+      "en": "What is the average temperature of Chennai on the eastern coast during winter?",
+      "optionsHi": [
+        "10°C से 15°C",
+        "15°C से 20°C",
+        "24°C से 25°C",
+        "30°C से 32°C"
+      ],
+      "optionsEn": [
+        "10°C to 15°C",
+        "15°C to 20°C",
+        "24°C to 25°C",
+        "30°C to 32°C"
+      ],
+      "ans": 2,
+      "expHi": "पूर्वी तट पर चेन्नई का औसत तापमान 24° सेल्सियस से 25° सेल्सियस के बीच होता है।",
+      "expEn": "The average temperature of Chennai, on the eastern coast, is between 24°–25° Celsius.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "चेन्नई"
+          ],
+          "en": [
+            "Chennai"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "24°C से 25°C"
+          ],
+          "en": [
+            "24°–25° Celsius"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "पूर्वी तट"
+          ],
+          "en": [
+            "eastern coast"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "चेन्नई",
+          "Chennai"
+        ],
+        [
+          "24°C से 25°C",
+          "24°–25° Celsius"
+        ],
+        [
+          "पूर्वी तट",
+          "eastern coast"
+        ]
+      ],
+      "proofKeywords": [
+        "चेन्नई",
+        "24° सेल्सियस",
+        "25° सेल्सियस"
+      ]
+    },
+    {
+      "id": 27,
+      "hi": "शीत ऋतु में उत्तरी मैदान का औसत तापमान कितना होता है?",
+      "en": "What is the average temperature in the northern plains during winter?",
+      "optionsHi": [
+        "0°C से 5°C",
+        "10°C से 15°C",
+        "20°C से 25°C",
+        "25°C से 30°C"
+      ],
+      "optionsEn": [
+        "0°C to 5°C",
+        "10°C to 15°C",
+        "20°C to 25°C",
+        "25°C to 30°C"
+      ],
+      "ans": 1,
+      "expHi": "शीत ऋतु में उत्तरी मैदान में औसत तापमान 10° सेल्सियस से 15° सेल्सियस के बीच होता है।",
+      "expEn": "In the northern plains, the average temperature ranges between 10°C and 15° Celsius.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "उत्तरी मैदान"
+          ],
+          "en": [
+            "northern plains"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "10°C से 15°C"
+          ],
+          "en": [
+            "10°C and 15° Celsius"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "उत्तरी मैदान",
+          "northern plains"
+        ],
+        [
+          "10°C से 15°C",
+          "10°C and 15° Celsius"
+        ]
+      ],
+      "proofKeywords": [
+        "उत्तरी मैदान",
+        "10° सेल्सियस",
+        "15° सेल्सियस"
+      ]
+    },
+    {
+      "id": 28,
+      "hi": "शीत ऋतु में उत्तरी भारत में दिन और रात कैसे होते हैं?",
+      "en": "How are the days and nights in northern India during the cold weather season?",
+      "optionsHi": [
+        "दिन गर्म तथा रातें ठंडी",
+        "दिन ठंडे तथा रातें गर्म",
+        "दिन और रात दोनों गर्म",
+        "दिन और रात दोनों में वर्षा"
+      ],
+      "optionsEn": [
+        "Days are warm and nights are cold",
+        "Days are cold and nights are warm",
+        "Both days and nights are warm",
+        "Rain occurs both day and night"
+      ],
+      "ans": 0,
+      "expHi": "शीत ऋतु में दिन गर्म तथा रातें ठंडी होती हैं। उत्तर में तुषारापात सामान्य है तथा हिमालय के ऊपरी ढालों पर हिमपात होता है।",
+      "expEn": "Days are warm and nights are cold. Frost is common in the north and the higher slopes of the Himalayas experience snowfall.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "दिन गर्म"
+          ],
+          "en": [
+            "Days are warm"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "रातें ठंडी"
+          ],
+          "en": [
+            "nights are cold"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "तुषारापात"
+          ],
+          "en": [
+            "Frost"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "दिन गर्म",
+          "Days are warm"
+        ],
+        [
+          "रातें ठंडी",
+          "nights are cold"
+        ],
+        [
+          "तुषारापात",
+          "Frost"
+        ]
+      ],
+      "proofKeywords": [
+        "दिन गर्म तथा रातें ठंडी",
+        "तुषारापात"
+      ]
+    },
+    {
+      "id": 29,
+      "hi": "भारत के मानसून आगमन मानचित्र (चित्र 4.4) के अनुसार केरल (तिरुवनंतपुरम्) में मानसून का आगमन सामान्यतः किस तिथि को होता है?",
+      "en": "According to the Monsoon Onset map (Fig. 4.4), on which date does the monsoon normally arrive in Kerala (Thiruvananthapuram)?",
+      "optionsHi": [
+        "25 मई",
+        "1 जून",
+        "10 जून",
+        "15 जून"
+      ],
+      "optionsEn": [
+        "25 May",
+        "1 June",
+        "10 June",
+        "15 June"
+      ],
+      "ans": 1,
+      "expHi": "मानसून आगमन मानचित्र के अनुसार 1 जून को मानसून केरल (तिरुवनंतपुरम्) तथा पूर्वोत्तर भारत में पहुँचता है।",
+      "expEn": "According to the onset of monsoon map, the monsoon arrives in Kerala (Thiruvananthapuram) around 1 June.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "1 जून"
+          ],
+          "en": [
+            "1 June"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "तिरुवनंतपुरम्"
+          ],
+          "en": [
+            "Thiruvananthapuram"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "मानसून का आगमन"
+          ],
+          "en": [
+            "onset of monsoon"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "1 जून",
+          "1 June"
+        ],
+        [
+          "तिरुवनंतपुरम्",
+          "Thiruvananthapuram"
+        ],
+        [
+          "मानसून का आगमन",
+          "onset of monsoon"
+        ]
+      ],
+      "proofKeywords": [
+        "1 जून",
+        "तिरुवनंतपुरम्",
+        "मानसून का आगमन"
+      ]
+    },
+    {
+      "id": 30,
+      "hi": "मानसून आगमन मानचित्र के अनुसार मुंबई और पटना में मानसून सामान्यतः किस तिथि को पहुँचता है?",
+      "en": "According to the Monsoon Onset map, around which date does the monsoon normally reach Mumbai and Patna?",
+      "optionsHi": [
+        "1 जून",
+        "5 जून",
+        "10 जून",
+        "1 जुलाई"
+      ],
+      "optionsEn": [
+        "1 June",
+        "5 June",
+        "10 June",
+        "1 July"
+      ],
+      "ans": 2,
+      "expHi": "मानसून आगमन मानचित्र के अनुसार मुंबई और पटना में मानसून लगभग 10 जून को पहुँचता है।",
+      "expEn": "According to the monsoon onset map, the monsoon reaches Mumbai and Patna around 10 June.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "मुंबई"
+          ],
+          "en": [
+            "Mumbai"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "पटना"
+          ],
+          "en": [
+            "Patna"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "10 जून"
+          ],
+          "en": [
+            "10 June"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "मुंबई",
+          "Mumbai"
+        ],
+        [
+          "पटना",
+          "Patna"
+        ],
+        [
+          "10 जून",
+          "10 June"
+        ]
+      ],
+      "proofKeywords": [
+        "10 जून",
+        "मुंबई",
+        "पटना"
+      ]
+    },
+    {
+      "id": 31,
+      "hi": "मानसून आगमन मानचित्र के अनुसार अहमदाबाद और लखनऊ में मानसून लगभग किस तिथि को पहुँचता है?",
+      "en": "According to the Monsoon Onset map, around which date does the monsoon reach Ahmedabad and Lucknow?",
+      "optionsHi": [
+        "1 जून",
+        "5 जून",
+        "15 जून",
+        "15 जुलाई"
+      ],
+      "optionsEn": [
+        "1 June",
+        "5 June",
+        "15 June",
+        "15 July"
+      ],
+      "ans": 2,
+      "expHi": "मानसून आगमन मानचित्र के अनुसार अहमदाबाद, भोपाल और लखनऊ में मानसून लगभग 15 जून को पहुँचता है।",
+      "expEn": "According to the monsoon onset map, the monsoon reaches Ahmedabad and Lucknow around 15 June.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "अहमदाबाद"
+          ],
+          "en": [
+            "Ahmedabad"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "लखनऊ"
+          ],
+          "en": [
+            "Lucknow"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "15 जून"
+          ],
+          "en": [
+            "15 June"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "अहमदाबाद",
+          "Ahmedabad"
+        ],
+        [
+          "लखनऊ",
+          "Lucknow"
+        ],
+        [
+          "15 जून",
+          "15 June"
+        ]
+      ],
+      "proofKeywords": [
+        "15 जून",
+        "अहमदाबाद",
+        "लखनऊ"
+      ]
+    },
+    {
+      "id": 32,
+      "hi": "मानसून आगमन मानचित्र के अनुसार पश्चिमी राजस्थान (पाकिस्तान सीमा के पास) में मानसून सबसे अंत में किस तिथि तक पहुँचता है?",
+      "en": "According to the Monsoon Onset map, by which date does the monsoon reach extreme western Rajasthan?",
+      "optionsHi": [
+        "15 जून",
+        "1 जुलाई",
+        "15 जुलाई",
+        "1 अगस्त"
+      ],
+      "optionsEn": [
+        "15 June",
+        "1 July",
+        "15 July",
+        "1 August"
+      ],
+      "ans": 2,
+      "expHi": "मानचित्र के अनुसार 15 जुलाई तक मानसून पश्चिमी राजस्थान के अंतिम छोर तक पहुँचता है।",
+      "expEn": "According to the map, the monsoon reaches extreme western Rajasthan by 15 July.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "पश्चिमी राजस्थान"
+          ],
+          "en": [
+            "western Rajasthan"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "15 जुलाई"
+          ],
+          "en": [
+            "15 July"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "पश्चिमी राजस्थान",
+          "western Rajasthan"
+        ],
+        [
+          "15 जुलाई",
+          "15 July"
+        ]
+      ],
+      "proofKeywords": [
+        "15 जुलाई",
+        "जयपुर",
+        "दिल्ली"
+      ]
+    },
+    {
+      "id": 33,
+      "hi": "मानसून की अनिश्चितता के कारण भारत में क्या स्थिति उत्पन्न होती है?",
+      "en": "What situation arises in India due to the uncertainties of the monsoon?",
+      "optionsHi": [
+        "पूरे देश में समान वर्षा होती है",
+        "यदि एक भाग में बाढ़ आती है तो दूसरे भाग में सूखा पड़ता है",
+        "केवल तटीय भागों में वर्षा होती है",
+        "कृषि कार्य कभी प्रभावित नहीं होते"
+      ],
+      "optionsEn": [
+        "Uniform rainfall occurs across the country",
+        "While it causes heavy floods in one part, it may be responsible for droughts in the other",
+        "Rainfall occurs only in coastal areas",
+        "Agricultural activities are never affected"
+      ],
+      "ans": 1,
+      "expHi": "शुष्क एवं आर्द्र स्थितियों की तीव्रता, आवृत्ति एवं समय काल में भिन्नता के कारण यदि एक भाग में बाढ़ आती है तो दूसरे भाग में सूखा पड़ता है।",
+      "expEn": "The alternation of dry and wet spells varies in intensity, frequency and duration; while it causes heavy floods in one part, it may be responsible for droughts in the other.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "बाढ़"
+          ],
+          "en": [
+            "floods"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "सूखा"
+          ],
+          "en": [
+            "droughts"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "अनिश्चितता"
+          ],
+          "en": [
+            "uncertainties"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "बाढ़",
+          "floods"
+        ],
+        [
+          "सूखा",
+          "droughts"
+        ],
+        [
+          "अनिश्चितता",
+          "uncertainties"
+        ]
+      ],
+      "proofKeywords": [
+        "अनिश्चितता",
+        "बाढ़",
+        "सूखा"
+      ]
+    },
+    {
+      "id": 34,
+      "hi": "मानसून की वापसी (परिवर्तनीय मौसम) किन महीनों के दौरान होती है?",
+      "en": "During which months does the retreating monsoon (transition season) occur?",
+      "optionsHi": [
+        "जून-जुलाई",
+        "अगस्त-सितंबर",
+        "अक्टूबर-नवंबर",
+        "जनवरी-फरवरी"
+      ],
+      "optionsEn": [
+        "June–July",
+        "August–September",
+        "October–November",
+        "January–February"
+      ],
+      "ans": 2,
+      "expHi": "अक्टूबर-नवंबर के दौरान दक्षिण की तरफ सूर्य की आभासी गति के कारण मानसून गर्त उत्तरी मैदानों के ऊपर शिथिल हो जाता है और मानसून की वापसी होती है।",
+      "expEn": "During October–November, with the apparent movement of the sun towards the south, the monsoon trough becomes weaker over the northern plains, leading to the retreating monsoon.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "मानसून की वापसी"
+          ],
+          "en": [
+            "retreating monsoon"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "अक्टूबर-नवंबर"
+          ],
+          "en": [
+            "October–November"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "सूर्य की आभासी गति"
+          ],
+          "en": [
+            "apparent movement of the sun"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "मानसून की वापसी",
+          "retreating monsoon"
+        ],
+        [
+          "अक्टूबर-नवंबर",
+          "October–November"
+        ],
+        [
+          "सूर्य की आभासी गति",
+          "apparent movement of the sun"
+        ]
+      ],
+      "proofKeywords": [
+        "मानसून की वापसी",
+        "अक्टूबर-नवंबर"
+      ]
+    },
+    {
+      "id": 35,
+      "hi": "अक्टूबर-नवंबर में उत्तरी मैदानों के ऊपर निम्न दाब वाले मानसून गर्त का स्थान धीरे-धीरे कौन ले लेता है?",
+      "en": "In October–November, what gradually replaces the low-pressure monsoon trough over the northern plains?",
+      "optionsHi": [
+        "एक और निम्न दाब प्रणाली",
+        "उच्च दाब प्रणाली (High-pressure system)",
+        "दक्षिण-पश्चिम मानसून",
+        "पश्चिमी विक्षोभ"
+      ],
+      "optionsEn": [
+        "Another low-pressure system",
+        "A high-pressure system",
+        "South-West Monsoon",
+        "Western disturbances"
+      ],
+      "ans": 1,
+      "expHi": "उत्तरी मैदानों के ऊपर मानसून गर्त शिथिल हो जाता है और धीरे-धीरे उच्च दाब प्रणाली इसका स्थान ले लेती है।",
+      "expEn": "The monsoon trough becomes weaker and is gradually replaced by a high-pressure system.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "निम्न दाब"
+          ],
+          "en": [
+            "low-pressure"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "उच्च दाब प्रणाली"
+          ],
+          "en": [
+            "high-pressure system"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "उत्तरी मैदानों"
+          ],
+          "en": [
+            "northern plains"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "निम्न दाब",
+          "low-pressure"
+        ],
+        [
+          "उच्च दाब प्रणाली",
+          "high-pressure system"
+        ],
+        [
+          "उत्तरी मैदानों",
+          "northern plains"
+        ]
+      ],
+      "proofKeywords": [
+        "उच्च दाब प्रणाली",
+        "मानसून गर्त"
+      ]
+    },
+    {
+      "id": 36,
+      "hi": "दक्षिण-पश्चिम मानसून पवनें उत्तरी मैदान से कब हट जाती हैं?",
+      "en": "When do the South-West Monsoon winds withdraw from the Northern Plains?",
+      "optionsHi": [
+        "सितंबर के प्रारंभ में",
+        "अक्टूबर के प्रारंभ में",
+        "दिसंबर के अंत में",
+        "मई के अंत में"
+      ],
+      "optionsEn": [
+        "By the beginning of September",
+        "By the beginning of October",
+        "By the end of December",
+        "By the end of May"
+      ],
+      "ans": 1,
+      "expHi": "अक्टूबर के प्रारंभ में मानसून पवनें उत्तर के मैदान से हट जाती हैं।",
+      "expEn": "By the beginning of October, the monsoon withdraws from the Northern Plains.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "अक्टूबर के प्रारंभ"
+          ],
+          "en": [
+            "beginning of October"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "उत्तर के मैदान"
+          ],
+          "en": [
+            "Northern Plains"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "हट जाती हैं"
+          ],
+          "en": [
+            "withdraws"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "अक्टूबर के प्रारंभ",
+          "beginning of October"
+        ],
+        [
+          "उत्तर के मैदान",
+          "Northern Plains"
+        ],
+        [
+          "हट जाती हैं",
+          "withdraws"
+        ]
+      ],
+      "proofKeywords": [
+        "अक्टूबर के प्रारंभ में",
+        "उत्तर के मैदान से हट"
+      ]
+    },
+    {
+      "id": 37,
+      "hi": "अक्टूबर-नवंबर में पूर्वी तट पर किन नदियों के सघन आबादी वाले डेल्टा प्रदेशों में अक्सर विनाशकारी चक्रवात आते हैं?",
+      "en": "The thickly populated deltas of which rivers on the eastern coast are frequently struck by destructive cyclones?",
+      "optionsHi": [
+        "गंगा, यमुना और ब्रह्मपुत्र",
+        "गोदावरी, कृष्णा एवं कावेरी",
+        "नर्मदा, तापी और माही",
+        "सिंधु, झेलम और चिनाब"
+      ],
+      "optionsEn": [
+        "Ganga, Yamuna and Brahmaputra",
+        "Godavari, Krishna and Kaveri",
+        "Narmada, Tapi and Mahi",
+        "Indus, Jhelum and Chenab"
+      ],
+      "ans": 1,
+      "expHi": "गोदावरी, कृष्णा एवं कावेरी नदियों के सघन आबादी वाले डेल्टा प्रदेशों में अक्सर चक्रवात आते हैं, जिससे बड़े पैमाने पर जान-माल की क्षति होती है।",
+      "expEn": "The thickly populated deltas of the Godavari, the Krishna and the Kaveri are frequently struck by cyclones, which cause great damage to life and property.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "गोदावरी, कृष्णा एवं कावेरी"
+          ],
+          "en": [
+            "Godavari, Krishna and Kaveri"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "डेल्टा प्रदेशों"
+          ],
+          "en": [
+            "deltas"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "चक्रवात"
+          ],
+          "en": [
+            "cyclones"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "गोदावरी, कृष्णा एवं कावेरी",
+          "Godavari, Krishna and Kaveri"
+        ],
+        [
+          "डेल्टा प्रदेशों",
+          "deltas"
+        ],
+        [
+          "चक्रवात",
+          "cyclones"
+        ]
+      ],
+      "proofKeywords": [
+        "गोदावरी, कृष्णा एवं कावेरी",
+        "डेल्टा प्रदेशों",
+        "चक्रवात"
+      ]
+    },
+    {
+      "id": 38,
+      "hi": "कभी-कभी ये उष्ण कटिबंधीय चक्रवात किन अन्य पूर्वी राज्यों के तटों को भी प्रभावित करते हैं?",
+      "en": "Sometimes these tropical cyclones also arrive at the coasts of which other eastern states?",
+      "optionsHi": [
+        "गुजरात और महाराष्ट्र",
+        "ओडिशा और पश्चिम बंगाल",
+        "केरल और कर्नाटक",
+        "गोवा और गुजरात"
+      ],
+      "optionsEn": [
+        "Gujarat and Maharashtra",
+        "Odisha and West Bengal",
+        "Kerala and Karnataka",
+        "Goa and Gujarat"
+      ],
+      "ans": 1,
+      "expHi": "कभी-कभी ये चक्रवात ओडिशा, पश्चिम बंगाल एवं बांग्लादेश के तटीय क्षेत्रों में भी पहुँच जाते हैं।",
+      "expEn": "Sometimes, these cyclones arrive at the coasts of Odisha, West Bengal and Bangladesh.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "ओडिशा"
+          ],
+          "en": [
+            "Odisha"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "पश्चिम बंगाल"
+          ],
+          "en": [
+            "West Bengal"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "चक्रवात"
+          ],
+          "en": [
+            "cyclones"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "ओडिशा",
+          "Odisha"
+        ],
+        [
+          "पश्चिम बंगाल",
+          "West Bengal"
+        ],
+        [
+          "चक्रवात",
+          "cyclones"
+        ]
+      ],
+      "proofKeywords": [
+        "ओडिशा",
+        "पश्चिम बंगाल"
+      ]
+    },
+    {
+      "id": 39,
+      "hi": "हिमालय भारतीय उपमहाद्वीप की रक्षा किससे करता है?",
+      "en": "What does the Himalayas protect the Indian subcontinent from?",
+      "optionsHi": [
+        "दक्षिण-पश्चिम मानसून से",
+        "मध्य एशिया से आने वाली अत्यंत ठंडी पवनों से",
+        "बंगाल की खाड़ी के चक्रवातों से",
+        "अरब सागर की गर्म हवाओं से"
+      ],
+      "optionsEn": [
+        "From South-West Monsoon",
+        "From extremely cold winds from Central Asia",
+        "From Bay of Bengal cyclones",
+        "From warm Arabian Sea winds"
+      ],
+      "ans": 1,
+      "expHi": "हिमालय अत्यंत ठंडी पवनों से भारतीय उपमहाद्वीप की रक्षा करता है, जिसके कारण अपेक्षाकृत उच्च अक्षांशों के बावजूद उत्तरी भारत में निरंतर ऊँचा तापमान बना रहता है।",
+      "expEn": "The Himalayas protect the subcontinent from extremely cold winds from central Asia, enabling northern India to have uniformly higher temperatures compared to other areas on the same latitudes.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "हिमालय"
+          ],
+          "en": [
+            "Himalayas"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "अत्यंत ठंडी पवनों"
+          ],
+          "en": [
+            "extremely cold winds"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "भारतीय उपमहाद्वीप"
+          ],
+          "en": [
+            "Indian subcontinent"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "हिमालय",
+          "Himalayas"
+        ],
+        [
+          "अत्यंत ठंडी पवनों",
+          "extremely cold winds"
+        ],
+        [
+          "भारतीय उपमहाद्वीप",
+          "Indian subcontinent"
+        ]
+      ],
+      "proofKeywords": [
+        "हिमालय अत्यंत ठंडी पवनों",
+        "भारतीय उपमहाद्वीप की रक्षा"
+      ]
+    },
+    {
+      "id": 40,
+      "hi": "NCERT की तालिका-I के अनुसार निम्नलिखित में से किस शहर में वार्षिक वर्षा सबसे अधिक (225.3 से.मी.) दर्ज की गई है?",
+      "en": "According to NCERT Table-I, which of the following cities records the highest annual rainfall (225.3 cm)?",
+      "optionsHi": [
+        "मुंबई (183.4 से.मी.)",
+        "शिलांग (225.3 से.मी.)",
+        "तिरुवनंतपुरम् (181.2 से.मी.)",
+        "कोलकाता (162.5 से.मी.)"
+      ],
+      "optionsEn": [
+        "Mumbai (183.4 cm)",
+        "Shillong (225.3 cm)",
+        "Thiruvananthapuram (181.2 cm)",
+        "Kolkata (162.5 cm)"
+      ],
+      "ans": 1,
+      "expHi": "तालिका-I के अनुसार शिलांग की वार्षिक वर्षा 225.3 से.मी. है, जो दी गई सूची के शहरों में सर्वाधिक है।",
+      "expEn": "According to Table-I, Shillong records 225.3 cm of annual rainfall, the highest among the listed cities.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "शिलांग"
+          ],
+          "en": [
+            "Shillong"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "225.3 से.मी."
+          ],
+          "en": [
+            "225.3 cm"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "वार्षिक वर्षा"
+          ],
+          "en": [
+            "annual rainfall"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "शिलांग",
+          "Shillong"
+        ],
+        [
+          "225.3 से.मी.",
+          "225.3 cm"
+        ],
+        [
+          "वार्षिक वर्षा",
+          "annual rainfall"
+        ]
+      ],
+      "proofKeywords": [
+        "शिलांग",
+        "225.3"
+      ]
+    },
+    {
+      "id": 41,
+      "hi": "NCERT की तालिका-I के अनुसार भारत का सबसे शुष्कतम स्थान कौन-सा है जिसकी वार्षिक वर्षा केवल 8.5 से.मी. है?",
+      "en": "According to NCERT Table-I, which is the driest station with an annual rainfall of only 8.5 cm?",
+      "optionsHi": [
+        "जोधपुर (36.6 से.मी.)",
+        "दिल्ली (67.0 से.मी.)",
+        "लेह (8.5 से.मी.)",
+        "बेंगलुरु (88.9 से.मी.)"
+      ],
+      "optionsEn": [
+        "Jodhpur (36.6 cm)",
+        "Delhi (67.0 cm)",
+        "Leh (8.5 cm)",
+        "Bengaluru (88.9 cm)"
+      ],
+      "ans": 2,
+      "expHi": "तालिका-I के अनुसार लेह (34° उ., ऊँचाई 3506 मीटर) की वार्षिक वर्षा केवल 8.5 से.मी. है।",
+      "expEn": "According to Table-I, Leh (34°N, altitude 3506 m) receives only 8.5 cm of annual rainfall.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "लेह"
+          ],
+          "en": [
+            "Leh"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "8.5 से.मी."
+          ],
+          "en": [
+            "8.5 cm"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "शुष्कतम"
+          ],
+          "en": [
+            "driest"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "लेह",
+          "Leh"
+        ],
+        [
+          "8.5 से.मी.",
+          "8.5 cm"
+        ],
+        [
+          "शुष्कतम",
+          "driest"
+        ]
+      ],
+      "proofKeywords": [
+        "लेह",
+        "8.5",
+        "3506"
+      ]
+    },
+    {
+      "id": 42,
+      "hi": "तालिका-I के अनुसार लेह में जनवरी का औसत तापमान कितना होता है?",
+      "en": "According to Table-I, what is the mean January temperature in Leh?",
+      "optionsHi": [
+        "0.0°C",
+        "-5.6°C",
+        "-8.5°C",
+        "-7.2°C"
+      ],
+      "optionsEn": [
+        "0.0°C",
+        "-5.6°C",
+        "-8.5°C",
+        "-7.2°C"
+      ],
+      "ans": 2,
+      "expHi": "तालिका-I के अनुसार लेह में जनवरी का औसत तापमान -8.5°C होता है (सबसे ठंडा महीना)।",
+      "expEn": "According to Table-I, the mean January temperature in Leh is -8.5°C.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "लेह"
+          ],
+          "en": [
+            "Leh"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "जनवरी"
+          ],
+          "en": [
+            "January"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "-8.5°C"
+          ],
+          "en": [
+            "-8.5°C"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "लेह",
+          "Leh"
+        ],
+        [
+          "जनवरी",
+          "January"
+        ],
+        [
+          "-8.5°C",
+          "-8.5°C"
+        ]
+      ],
+      "proofKeywords": [
+        "लेह",
+        "-8.5"
+      ]
+    },
+    {
+      "id": 43,
+      "hi": "तालिका-I के अनुसार चेन्नई में सर्वाधिक वर्षा किन दो महीनों में होती है?",
+      "en": "According to Table-I, in which two months does Chennai receive its maximum rainfall?",
+      "optionsHi": [
+        "जून और जुलाई",
+        "जुलाई और अगस्त",
+        "अक्टूबर (30.6 से.मी.) और नवंबर (35.0 से.मी.)",
+        "मई और जून"
+      ],
+      "optionsEn": [
+        "June and July",
+        "July and August",
+        "October (30.6 cm) and November (35.0 cm)",
+        "May and June"
+      ],
+      "ans": 2,
+      "expHi": "तालिका-I के अनुसार चेन्नई में अक्टूबर में 30.6 से.मी. और नवंबर में 35.0 से.मी. वर्षा होती है (कुल वार्षिक वर्षा 128.6 से.मी.)।",
+      "expEn": "According to Table-I, Chennai receives 30.6 cm in October and 35.0 cm in November (total annual rainfall 128.6 cm).",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "चेन्नई"
+          ],
+          "en": [
+            "Chennai"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "अक्टूबर"
+          ],
+          "en": [
+            "October"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "नवंबर"
+          ],
+          "en": [
+            "November"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "चेन्नई",
+          "Chennai"
+        ],
+        [
+          "अक्टूबर",
+          "October"
+        ],
+        [
+          "नवंबर",
+          "November"
+        ]
+      ],
+      "proofKeywords": [
+        "चेन्नई",
+        "30.6",
+        "35.0",
+        "128.6"
+      ]
+    },
+    {
+      "id": 44,
+      "hi": "तालिका-I के अनुसार मुंबई में किस महीने में सर्वाधिक वर्षा (61.0 से.मी.) होती है?",
+      "en": "According to Table-I, in which month does Mumbai receive its highest rainfall (61.0 cm)?",
+      "optionsHi": [
+        "जून",
+        "जुलाई",
+        "अगस्त",
+        "सितंबर"
+      ],
+      "optionsEn": [
+        "June",
+        "July",
+        "August",
+        "September"
+      ],
+      "ans": 1,
+      "expHi": "तालिका-I के अनुसार मुंबई में जुलाई महीने में सर्वाधिक 61.0 से.मी. वर्षा होती है (जून में 50.6 से.मी.)।",
+      "expEn": "According to Table-I, Mumbai receives its highest rainfall of 61.0 cm in July (50.6 cm in June).",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "मुंबई"
+          ],
+          "en": [
+            "Mumbai"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "जुलाई"
+          ],
+          "en": [
+            "July"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "61.0 से.मी."
+          ],
+          "en": [
+            "61.0 cm"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "मुंबई",
+          "Mumbai"
+        ],
+        [
+          "जुलाई",
+          "July"
+        ],
+        [
+          "61.0 से.मी.",
+          "61.0 cm"
+        ]
+      ],
+      "proofKeywords": [
+        "मुंबई",
+        "61.0",
+        "183.4"
+      ]
+    },
+    {
+      "id": 45,
+      "hi": "तालिका-I के अनुसार दिल्ली की वार्षिक वर्षा कितनी है?",
+      "en": "According to Table-I, what is the annual rainfall of Delhi?",
+      "optionsHi": [
+        "36.6 से.मी.",
+        "67.0 से.मी.",
+        "88.9 से.मी.",
+        "124.2 से.मी."
+      ],
+      "optionsEn": [
+        "36.6 cm",
+        "67.0 cm",
+        "88.9 cm",
+        "124.2 cm"
+      ],
+      "ans": 1,
+      "expHi": "तालिका-I के अनुसार दिल्ली (29° उ., ऊँचाई 219 मीटर) की वार्षिक वर्षा 67.0 से.मी. है।",
+      "expEn": "According to Table-I, Delhi (29°N, altitude 219 m) receives 67.0 cm of annual rainfall.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "दिल्ली"
+          ],
+          "en": [
+            "Delhi"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "67.0 से.मी."
+          ],
+          "en": [
+            "67.0 cm"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "दिल्ली",
+          "Delhi"
+        ],
+        [
+          "67.0 से.मी.",
+          "67.0 cm"
+        ]
+      ],
+      "proofKeywords": [
+        "दिल्ली",
+        "67.0"
+      ]
+    },
+    {
+      "id": 46,
+      "hi": "तालिका-I के अनुसार निम्नलिखित में से किस शहर में सबसे अधिक सम जलवायु (कम तापांतर) पाई जाती है?",
+      "en": "According to Table-I, which of the following cities has the most equable climate (least annual range of temperature)?",
+      "optionsHi": [
+        "दिल्ली",
+        "जोधपुर",
+        "तिरुवनंतपुरम्",
+        "लेह"
+      ],
+      "optionsEn": [
+        "Delhi",
+        "Jodhpur",
+        "Thiruvananthapuram",
+        "Leh"
+      ],
+      "ans": 2,
+      "expHi": "तालिका-I के अनुसार तिरुवनंतपुरम् (8°29' उ.) का तापमान वर्ष भर लगभग 26.2°C से 28.7°C के बीच रहता है, जो सबसे सम जलवायु दर्शाता है।",
+      "expEn": "According to Table-I, Thiruvananthapuram (8°29'N) has temperatures ranging only between 26.2°C and 28.7°C throughout the year, showing the most equable climate.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "तिरुवनंतपुरम्"
+          ],
+          "en": [
+            "Thiruvananthapuram"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "सम जलवायु"
+          ],
+          "en": [
+            "equable climate"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "तिरुवनंतपुरम्",
+          "Thiruvananthapuram"
+        ],
+        [
+          "सम जलवायु",
+          "equable climate"
+        ]
+      ],
+      "proofKeywords": [
+        "तिरुवनंतपुरम्",
+        "26.2",
+        "28.7"
+      ]
+    },
+    {
+      "id": 47,
+      "hi": "तालिका-I के अनुसार नागपुर में सबसे गर्म महीना कौन-सा है जहाँ औसत तापमान 35.5°C पहुँच जाता है?",
+      "en": "According to Table-I, which is the hottest month in Nagpur where the mean temperature reaches 35.5°C?",
+      "optionsHi": [
+        "अप्रैल",
+        "मई",
+        "जून",
+        "जुलाई"
+      ],
+      "optionsEn": [
+        "April",
+        "May",
+        "June",
+        "July"
+      ],
+      "ans": 1,
+      "expHi": "तालिका-I के अनुसार नागपुर में मई सबसे गर्म महीना है (35.5°C) और इसकी वार्षिक वर्षा 124.2 से.मी. है।",
+      "expEn": "According to Table-I, May is the hottest month in Nagpur (35.5°C) and its annual rainfall is 124.2 cm.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "नागपुर"
+          ],
+          "en": [
+            "Nagpur"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "मई"
+          ],
+          "en": [
+            "May"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "35.5°C"
+          ],
+          "en": [
+            "35.5°C"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "नागपुर",
+          "Nagpur"
+        ],
+        [
+          "मई",
+          "May"
+        ],
+        [
+          "35.5°C",
+          "35.5°C"
+        ]
+      ],
+      "proofKeywords": [
+        "नागपुर",
+        "35.5",
+        "124.2"
+      ]
+    },
+    {
+      "id": 48,
+      "hi": "तालिका-I के अनुसार जोधपुर की वार्षिक वर्षा कितनी है?",
+      "en": "According to Table-I, what is the annual rainfall of Jodhpur?",
+      "optionsHi": [
+        "8.5 से.मी.",
+        "36.6 से.मी.",
+        "67.0 से.मी.",
+        "88.9 से.मी."
+      ],
+      "optionsEn": [
+        "8.5 cm",
+        "36.6 cm",
+        "67.0 cm",
+        "88.9 cm"
+      ],
+      "ans": 1,
+      "expHi": "तालिका-I के अनुसार जोधपुर (26°18' उ.) की वार्षिक वर्षा 36.6 से.मी. है।",
+      "expEn": "According to Table-I, Jodhpur (26°18'N) has an annual rainfall of 36.6 cm.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "जोधपुर"
+          ],
+          "en": [
+            "Jodhpur"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "36.6 से.मी."
+          ],
+          "en": [
+            "36.6 cm"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "जोधपुर",
+          "Jodhpur"
+        ],
+        [
+          "36.6 से.मी.",
+          "36.6 cm"
+        ]
+      ],
+      "proofKeywords": [
+        "जोधपुर",
+        "36.6"
+      ]
+    },
+    {
+      "id": 49,
+      "hi": "तालिका-I के अनुसार कोलकाता और बेंगलुरु की वार्षिक वर्षा क्रमशः कितनी है?",
+      "en": "According to Table-I, what is the annual rainfall of Kolkata and Bengaluru respectively?",
+      "optionsHi": [
+        "162.5 से.मी. और 88.9 से.मी.",
+        "88.9 से.मी. और 162.5 से.मी.",
+        "183.4 से.मी. और 128.6 से.मी.",
+        "124.2 से.मी. और 67.0 से.मी."
+      ],
+      "optionsEn": [
+        "162.5 cm and 88.9 cm",
+        "88.9 cm and 162.5 cm",
+        "183.4 cm and 128.6 cm",
+        "124.2 cm and 67.0 cm"
+      ],
+      "ans": 0,
+      "expHi": "तालिका-I के अनुसार कोलकाता की वार्षिक वर्षा 162.5 से.मी. और बेंगलुरु की वार्षिक वर्षा 88.9 से.मी. है।",
+      "expEn": "According to Table-I, the annual rainfall of Kolkata is 162.5 cm and that of Bengaluru is 88.9 cm.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "कोलकाता"
+          ],
+          "en": [
+            "Kolkata"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "162.5 से.मी."
+          ],
+          "en": [
+            "162.5 cm"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "बेंगलुरु"
+          ],
+          "en": [
+            "Bengaluru"
+          ]
+        },
+        {
+          "id": "a4",
+          "hi": [
+            "88.9 से.मी."
+          ],
+          "en": [
+            "88.9 cm"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "कोलकाता",
+          "Kolkata"
+        ],
+        [
+          "162.5 से.मी.",
+          "162.5 cm"
+        ],
+        [
+          "बेंगलुरु",
+          "Bengaluru"
+        ],
+        [
+          "88.9 से.मी.",
+          "88.9 cm"
+        ]
+      ],
+      "proofKeywords": [
+        "कोलकाता",
+        "162.5",
+        "बेंगलुरु",
+        "88.9"
+      ]
+    },
+    {
+      "id": 50,
+      "hi": "भारत में मानसून को 'एकता का परिचायक' क्यों समझा जाता है?",
+      "en": "Why is the monsoon considered a 'unifying bond' in India?",
+      "optionsHi": [
+        "क्योंकि यह केवल उत्तर भारत में वर्षा करता है",
+        "क्योंकि संपूर्ण भारतीय भूदृश्य, जीव-जंतु, वनस्पति, कृषि चक्र तथा लोगों के त्योहार मानसून के चारों ओर घूमते हैं",
+        "क्योंकि यह पूरे वर्ष एक ही दिशा में बहता है",
+        "क्योंकि यह केवल तटीय राज्यों को जोड़ता है"
+      ],
+      "optionsEn": [
+        "Because it brings rain only to North India",
+        "Because the entire Indian landscape, its animal and plant life, agricultural calendar and festivals revolve around the monsoon",
+        "Because it blows in one direction all year",
+        "Because it connects only coastal states"
+      ],
+      "ans": 1,
+      "expHi": "संपूर्ण भारतीय भूदृश्य, इसके जीव तथा वनस्पति, इसका कृषि चक्र, मानव जीवन तथा उनके त्योहार—सभी इस मानसूनी लय के चारों ओर घूम रहे हैं। इसलिए मानसून को एकता का परिचायक कहा जाता है।",
+      "expEn": "The Indian landscape, its animal and plant life, its entire agricultural calendar and the life of the people, including their festivities, revolve around this phenomenon; hence the monsoon acts as a unifying bond.",
+      "align": [
+        {
+          "id": "a1",
+          "hi": [
+            "एकता का परिचायक"
+          ],
+          "en": [
+            "unifying bond"
+          ]
+        },
+        {
+          "id": "a2",
+          "hi": [
+            "कृषि चक्र"
+          ],
+          "en": [
+            "agricultural calendar"
+          ]
+        },
+        {
+          "id": "a3",
+          "hi": [
+            "त्योहार"
+          ],
+          "en": [
+            "festivities"
+          ]
+        }
+      ],
+      "hlMap": [
+        [
+          "एकता का परिचायक",
+          "unifying bond"
+        ],
+        [
+          "कृषि चक्र",
+          "agricultural calendar"
+        ],
+        [
+          "त्योहार",
+          "festivities"
+        ]
+      ],
+      "proofKeywords": [
+        "एकता का परिचायक",
+        "मानसून"
+      ]
+    }
+  ],
+  "books": {
+    "ncert": {
+      "id": "ncert",
+      "label": "NCERT Ch-4 (Upload PDF)",
+      "title": "NCERT Class 9 Geography Ch 4 - Climate (जलवायु)",
+      "externalPdf": true,
+      "pages": []
+    }
+  },
+  "proofs": {
+    "ncert": {
+      "1": [
+        {
+          "q": 1,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 14.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 2,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 18.5,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 3,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 22.5,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 4,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 31.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "q": 5,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 18.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 6,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 22.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 7,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 26.5,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 8,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 30.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "q": 9,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 42.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "q": 10,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 16.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 11,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 22.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 12,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 38.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 13,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 44.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 14,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 49.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "5": [
+        {
+          "q": 15,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 16.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 16,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 28.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 17,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 36.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 18,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 40.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 19,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 44.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "6": [
+        {
+          "q": 20,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 20.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 21,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 28.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 22,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 36.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "7": [
+        {
+          "q": 23,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 15.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 24,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 20.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 25,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 24.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 26,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 29.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 27,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 33.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 28,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 38.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "8": [
+        {
+          "q": 29,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 82.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 30,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 52.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 31,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 45.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 32,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 35.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "9": [
+        {
+          "q": 33,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 32.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "10": [
+        {
+          "q": 34,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 18.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 35,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 24.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 36,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 30.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "11": [
+        {
+          "q": 37,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 22.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 38,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 28.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "12": [
+        {
+          "q": 39,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 18.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 50,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 12.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ],
+      "17": [
+        {
+          "q": 40,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 68.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 41,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 88.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 42,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 86.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 43,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 52.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 44,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 26.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 45,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 40.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 46,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 78.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 47,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 60.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 48,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 46.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        },
+        {
+          "q": 49,
+          "boxes": [
+            {
+              "x": 10.0,
+              "y": 32.0,
+              "w": 80.0,
+              "h": 2.8
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "proofIndex": {
+    "1": {
+      "ncert": 1
+    },
+    "2": {
+      "ncert": 1
+    },
+    "3": {
+      "ncert": 1
+    },
+    "4": {
+      "ncert": 1
+    },
+    "5": {
+      "ncert": 2
+    },
+    "6": {
+      "ncert": 2
+    },
+    "7": {
+      "ncert": 2
+    },
+    "8": {
+      "ncert": 2
+    },
+    "9": {
+      "ncert": 3
+    },
+    "10": {
+      "ncert": 4
+    },
+    "11": {
+      "ncert": 4
+    },
+    "12": {
+      "ncert": 4
+    },
+    "13": {
+      "ncert": 4
+    },
+    "14": {
+      "ncert": 4
+    },
+    "15": {
+      "ncert": 5
+    },
+    "16": {
+      "ncert": 5
+    },
+    "17": {
+      "ncert": 5
+    },
+    "18": {
+      "ncert": 5
+    },
+    "19": {
+      "ncert": 5
+    },
+    "20": {
+      "ncert": 6
+    },
+    "21": {
+      "ncert": 6
+    },
+    "22": {
+      "ncert": 6
+    },
+    "23": {
+      "ncert": 7
+    },
+    "24": {
+      "ncert": 7
+    },
+    "25": {
+      "ncert": 7
+    },
+    "26": {
+      "ncert": 7
+    },
+    "27": {
+      "ncert": 7
+    },
+    "28": {
+      "ncert": 7
+    },
+    "29": {
+      "ncert": 8
+    },
+    "30": {
+      "ncert": 8
+    },
+    "31": {
+      "ncert": 8
+    },
+    "32": {
+      "ncert": 8
+    },
+    "33": {
+      "ncert": 9
+    },
+    "34": {
+      "ncert": 10
+    },
+    "35": {
+      "ncert": 10
+    },
+    "36": {
+      "ncert": 10
+    },
+    "37": {
+      "ncert": 11
+    },
+    "38": {
+      "ncert": 11
+    },
+    "39": {
+      "ncert": 12
+    },
+    "40": {
+      "ncert": 17
+    },
+    "41": {
+      "ncert": 17
+    },
+    "42": {
+      "ncert": 17
+    },
+    "43": {
+      "ncert": 17
+    },
+    "44": {
+      "ncert": 17
+    },
+    "45": {
+      "ncert": 17
+    },
+    "46": {
+      "ncert": 17
+    },
+    "47": {
+      "ncert": 17
+    },
+    "48": {
+      "ncert": 17
+    },
+    "49": {
+      "ncert": 17
+    },
+    "50": {
+      "ncert": 12
+    }
+  }
+}
