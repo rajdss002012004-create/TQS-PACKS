@@ -3004,21 +3004,21 @@
     "plans": [
       {
         "id": "p30",
-        "title": "1 Month",
-        "price": "₹99",
+        "title": "Plan 1",
+        "price": "",
         "durationDays": 30,
         "badge": ""
       },
       {
         "id": "p90",
-        "title": "3 Months",
-        "price": "₹199",
-        "durationDays": 90,
+        "title": "Plan 2",
+        "price": "",
+        "durationDays": 30,
         "badge": "POPULAR"
       },
       {
         "id": "p365",
-        "title": "1 Year",
+        "title": "Plan 3",
         "price": "₹499",
         "durationDays": 365,
         "badge": "BEST VALUE"
