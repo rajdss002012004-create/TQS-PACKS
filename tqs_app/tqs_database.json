@@ -59,6 +59,19 @@
       "order": 4
     }
   ],
-  "chapters": [],
+  "chapters": [
+    {
+      "id": "c_1798311391110136",
+      "subjectId": "s_1798310406017697",
+      "classLevel": 9,
+      "name": "CH-4(CLIMATE)",
+      "description": "",
+      "order": 0,
+      "proofPdfName": null,
+      "proofPages": [],
+      "scertPdfName": null,
+      "scertPages": []
+    }
+  ],
   "questions": []
 }
