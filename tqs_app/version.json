@@ -1,7 +1,7 @@
 {
-  "version": 1798371454,
-  "updatedAt": "2026-12-27T11:37:37.381Z",
-  "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@c8bc8d9d6777fc625e327abab454beb3359200c0/tqs_app/tqs_database.json",
+  "version": 1798371472,
+  "updatedAt": "2026-12-27T11:37:55.527Z",
+  "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@6b5487ab1bde2248f7f1d82d54558ab7b425bca2/tqs_app/tqs_database.json",
   "syncWorkerUrl": "https://tqs-sync.rajdss0201.workers.dev",
   "counts": {
     "banners": 1,
