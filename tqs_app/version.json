@@ -1,9 +1,9 @@
 {
-  "version": 1798373943,
-  "updatedAt": "2026-12-27T12:19:06.880Z",
-  "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@5f72b2ebb7529287eb5de8184aa766003e4351fb/tqs_app/tqs_database.json",
+  "version": 1798374112,
+  "updatedAt": "2026-12-27T12:22:04.160Z",
+  "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@fbcbb4b0d423299ee8b811d1e6e8399f5441fbdf/tqs_app/tqs_database.json",
   "counts": {
-    "banners": 1,
+    "banners": 2,
     "subjects": 5,
     "chapters": 1,
     "questions": 100
