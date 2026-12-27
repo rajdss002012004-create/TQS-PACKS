@@ -7,8 +7,8 @@
     "examsSectionTitle": "Exams"
   },
   "notice": {
-    "enabled": false,
-    "id": "n_1798374213354",
+    "enabled": true,
+    "id": "n_1798374429242",
     "badge": "FESTIVAL OFFER",
     "title": "",
     "message": "",
@@ -18,7 +18,7 @@
     "ctaType": "pro",
     "ctaTarget": "",
     "showEveryOpen": true,
-    "updatedAt": "2026-12-27T12:23:33.354Z"
+    "updatedAt": "2026-12-27T12:27:09.244Z"
   },
   "banners": [
     {
