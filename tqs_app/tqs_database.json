@@ -8,7 +8,7 @@
   },
   "notice": {
     "enabled": false,
-    "id": "n_1798373867850",
+    "id": "n_1798374213354",
     "badge": "FESTIVAL OFFER",
     "title": "",
     "message": "",
@@ -18,7 +18,7 @@
     "ctaType": "pro",
     "ctaTarget": "",
     "showEveryOpen": true,
-    "updatedAt": "2026-12-27T12:17:47.850Z"
+    "updatedAt": "2026-12-27T12:23:33.354Z"
   },
   "banners": [
     {
@@ -26,17 +26,6 @@
       "title": "BPSC TRE 4",
       "subtitle": "AI BASED MCQ",
       "badge": "NCERT /SCERT",
-      "themeIndex": 1,
-      "imageUrl": null,
-      "isLive": true,
-      "isPro": false,
-      "order": 1
-    },
-    {
-      "id": "b_1798374102700688",
-      "title": "Tre 4 gs",
-      "subtitle": "",
-      "badge": "HOT TEST",
       "themeIndex": 1,
       "imageUrl": null,
       "isLive": true,
@@ -3055,6 +3044,13 @@
         "price": "₹499",
         "durationDays": 365,
         "badge": "BEST VALUE"
+      },
+      {
+        "id": "p_1798374250116470",
+        "title": "New Plan",
+        "price": "₹299",
+        "durationDays": 180,
+        "badge": ""
       }
     ],
     "coupons": []
