@@ -1,12 +1,12 @@
 {
-  "version": 1798371594,
-  "updatedAt": "2026-12-27T11:39:57.959Z",
-  "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@428f6e0c1e82b256e3fb33d92e8a4b11a9daed78/tqs_app/tqs_database.json",
-  "syncWorkerUrl": "https://tqs-sync.rajdss0201.workers.dev",
+  "version": 1798372667,
+  "updatedAt": "2026-12-27T11:57:50.974Z",
+  "dataUrl": "https://cdn.jsdelivr.net/gh/rajdss002012004-create/TQS-PACKS@60dbab15dd451584428bedcd90ac7dd58ce6946e/tqs_app/tqs_database.json",
   "counts": {
     "banners": 1,
     "subjects": 5,
     "chapters": 1,
     "questions": 100
-  }
+  },
+  "syncWorkerUrl": "https://tqs-sync.rajdss0201.workers.dev"
 }
