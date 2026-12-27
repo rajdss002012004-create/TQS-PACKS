@@ -8,7 +8,7 @@
   },
   "notice": {
     "enabled": false,
-    "id": "n_default",
+    "id": "n_1798373867850",
     "badge": "FESTIVAL OFFER",
     "title": "",
     "message": "",
@@ -17,7 +17,8 @@
     "ctaLabel": "Explore Offers",
     "ctaType": "pro",
     "ctaTarget": "",
-    "showEveryOpen": false
+    "showEveryOpen": true,
+    "updatedAt": "2026-12-27T12:17:47.850Z"
   },
   "banners": [
     {
