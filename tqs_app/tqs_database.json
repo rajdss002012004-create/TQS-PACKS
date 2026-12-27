@@ -23,11 +23,11 @@
   "banners": [
     {
       "id": "b_cbse_bseb",
-      "title": "NCERT & SCERT",
+      "title": "BPSC TRE 4",
       "subtitle": "AI BASED MCQ",
-      "badge": "HOT TEST",
-      "imageUrl": null,
+      "badge": "NCERT /SCERT",
       "themeIndex": 1,
+      "imageUrl": null,
       "isLive": true,
       "isPro": false,
       "order": 1
