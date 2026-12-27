@@ -31,6 +31,17 @@
       "isLive": true,
       "isPro": false,
       "order": 1
+    },
+    {
+      "id": "b_1798374102700688",
+      "title": "Tre 4 gs",
+      "subtitle": "",
+      "badge": "HOT TEST",
+      "themeIndex": 1,
+      "imageUrl": null,
+      "isLive": true,
+      "isPro": false,
+      "order": 1
     }
   ],
   "subjects": [
