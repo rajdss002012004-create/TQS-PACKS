@@ -1,5 +1,24 @@
 {
-  "version": 4,
+  "version": 5,
+  "appConfig": {
+    "appTitle": "THE QUESTION SETTER",
+    "showSearch": true,
+    "searchPlaceholder": "Search exam or subject…",
+    "examsSectionTitle": "Exams"
+  },
+  "notice": {
+    "enabled": false,
+    "id": "n_default",
+    "badge": "FESTIVAL OFFER",
+    "title": "",
+    "message": "",
+    "imageUrl": "",
+    "couponCode": "",
+    "ctaLabel": "Explore Offers",
+    "ctaType": "pro",
+    "ctaTarget": "",
+    "showEveryOpen": false
+  },
   "banners": [
     {
       "id": "b_cbse_bseb",
@@ -2999,7 +3018,9 @@
     "enabled": true,
     "headline": "Unlock TQS PRO",
     "upiId": "6207579695@ptsbi",
+    "upiQrUrl": "",
     "whatsappNumber": "9296563887",
+    "whatsappTemplate": "Namaste! Mujhe TQS PRO unlock karwana hai.\nName: {name}\nMobile: {phone}\nExam: {exam}\nPlan: {plan}\nCoupon: {coupon}\nAmount: {price}\n\nMain payment screenshot abhi share kar raha/rahi hoon.",
     "supportNote": "UPI payment karke screenshot WhatsApp karein — Name aur Mobile Number match karke Activation Code milega.",
     "plans": [
       {
@@ -3023,6 +3044,7 @@
         "durationDays": 365,
         "badge": "BEST VALUE"
       }
-    ]
+    ],
+    "coupons": []
   }
 }
